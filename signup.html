@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        small {
+            color: red;
+            display: block;
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #result {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form id="registerForm">
+        <h2>Đăng ký tài khoản</h2>
+
+        <div class="form-group">
+            <label>Username</label>
+            <input type="text" id="username" placeholder="Nhập username">
+            <small id="usernameError"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="text" id="email" placeholder="Nhập email">
+            <small id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Nhập mật khẩu">
+            <small id="passwordError"></small>
+        </div>
+
+        <div class="form-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Nhập lại mật khẩu">
+            <small id="confirmPasswordError"></small>
+        </div>
+
+        <button type="submit">Đăng ký</button>
+
+        <p id="result"></p>
+    </form>
+
+    <script>
+        function validateUsername(username){
+            if (username.trim()===""){return "Username can't be empty";}
+            if (username.trim().length<4){return "Username must contain at least 4 characters";}
+            return "";
+        }
+        function validateEmail(email){
+            const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email.trim()===""){return "Email can't be empty";}
+            if (!regex.test(email)){return "Wrong email format";}
+            return "";
+        }
+        function validatePassword(password){
+            if (password.length<8){return "Password must contain at least 8 characters";}
+            if (!/[A-Z]/.test(password)){return "Password must contain uppercase";}
+            if (!/[a-z]/.test(password)){return "Password must contain lowercase";}
+            if (!/[0-9]/.test(password)){return "Password must contain number";}
+            return "";
+        }
+        function validateConfirmPassword(password, confirmPassword){
+            if (confirmPassword===""){return "Please confirm your password";}
+            if (password!==confirmPassword){return "Confirm password doesn't correct";}
+            return ""; 
+        }
+        const form = document.getElementById("registerForm");
+        form.addEventListener("submit", function(event){
+            event.preventDefault();
+            const username=document.getElementById("username").value;
+            const email=document.getElementById("email").value;
+            const password=document.getElementById("password").value;
+            const confirmPassword=document.getElementById("confirmPassword").value;
+            const usernameError=validateUsername(username);
+            const emailError = validateEmail(email);
+            const passwordError=validatePassword(password);
+            const confirmPasswordError = validateConfirmPassword(password,confirmPassword);
+            const isValid=
+                !usernameError&&
+                !emailError&&
+                !passwordError&&
+                !confirmPasswordError;
+            const result=document.getElementById("result");
+
+            // Hiển thị thông báo lỗi
+            document.getElementById("usernameError").textContent = usernameError;
+
+            document.getElementById("emailError").textContent = emailError;
+
+            document.getElementById("passwordError").textContent = passwordError;
+
+            document.getElementById("confirmPasswordError").textContent =
+                confirmPasswordError;
+
+            if (isValid){
+                result.style.color="green";
+                result.textContent="Register succesful!";
+                console.log({
+                    username:username,
+                    email:email,
+                    password:password
+                });
+            } else {
+                result.style.color="red";
+                result.textContent="Please check information again!";
+            }
+        })
+    </script>
+
+
+</body>
+</html>
