@@ -144,10 +144,11 @@ export class FirestoreService extends IStorageService {
   async seedInitialDataIfEmpty(seedData) {
     try {
       const historyCol = collection(this.db, "history_entries");
-      const snapshot = await getDocs(query(historyCol, firestoreLimit(1)));
+      const snapshot = await getDocs(query(historyCol, firestoreLimit(25)));
 
-      if (snapshot.empty && Array.isArray(seedData) && seedData.length > 0) {
-        console.log(`[Firestore] Đang khởi tạo ${seedData.length} mục dữ liệu lịch sử ban đầu...`);
+      // Nếu database chưa có hoặc đang có ít hơn dữ liệu cập nhật mới (ví dụ trước có 12 mục, nay có 155 mục)
+      if ((snapshot.empty || snapshot.size < 25) && Array.isArray(seedData) && seedData.length > 0) {
+        console.log(`[Firestore] Đang khởi tạo/đồng bộ ${seedData.length} mục dữ liệu lịch sử toàn diện...`);
         for (const item of seedData) {
           const docRef = doc(this.db, "history_entries", item.id);
           await setDoc(docRef, item);

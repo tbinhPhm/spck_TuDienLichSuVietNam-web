@@ -17,7 +17,8 @@ export class MockStorageService extends IStorageService {
   }
 
   initLocalStorage() {
-    if (!localStorage.getItem(this.storageKeyHistory)) {
+    const current = JSON.parse(localStorage.getItem(this.storageKeyHistory) || "[]");
+    if (current.length < SEED_HISTORY_DATA.length) {
       localStorage.setItem(this.storageKeyHistory, JSON.stringify(SEED_HISTORY_DATA));
     }
     if (!localStorage.getItem(this.storageKeyUsers)) {
