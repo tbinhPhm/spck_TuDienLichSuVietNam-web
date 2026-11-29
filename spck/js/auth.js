@@ -2,6 +2,7 @@
 import { initNavbar } from "./components/navbar.js";
 import { initFooter } from "./components/footer.js";
 import { getDatabaseService } from "./services/db-adapter.js";
+import { navigateTo } from "./components/page-transition.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   initNavbar("auth");
@@ -90,8 +91,8 @@ function handleLoginForm(db) {
       showAlert("Đăng nhập thành công! Đang chuyển hướng...", "success");
 
       setTimeout(() => {
-        window.location.href = "profile.html";
-      }, 1000);
+        navigateTo("profile.html");
+      }, 700);
     } catch (err) {
       console.error("Login failed:", err);
       let message = "Đăng nhập thất bại: " + err.message;
@@ -124,8 +125,8 @@ function handleAnonymousLogin(db) {
       showAlert("Đăng nhập ẩn danh thành công! Đang chuyển hướng...", "success");
 
       setTimeout(() => {
-        window.location.href = "profile.html";
-      }, 1000);
+        navigateTo("profile.html");
+      }, 700);
     } catch (err) {
       console.error("Anonymous login failed:", err);
       showAlert("Không thể đăng nhập ẩn danh: " + err.message, "danger");
@@ -192,8 +193,8 @@ function handleRegisterForm(db) {
       showAlert("Đăng ký tài khoản thành công! Đang chuyển hướng...", "success");
 
       setTimeout(() => {
-        window.location.href = "profile.html";
-      }, 1200);
+        navigateTo("profile.html");
+      }, 800);
     } catch (err) {
       console.error("Register failed:", err);
       let message = "Đăng ký thất bại: " + err.message;

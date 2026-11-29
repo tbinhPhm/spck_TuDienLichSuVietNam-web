@@ -3,6 +3,7 @@ import { initNavbar } from "./components/navbar.js";
 import { initFooter } from "./components/footer.js";
 import { getDatabaseService } from "./services/db-adapter.js";
 import { renderHistoryCardHTML, attachBookmarkHandlers } from "./main.js";
+import { navigateTo } from "./components/page-transition.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   initNavbar("profile");
@@ -70,7 +71,7 @@ async function renderUserProfile(db, user) {
   if (logoutBtn) {
     logoutBtn.addEventListener("click", async () => {
       await db.logout();
-      window.location.href = "index.html";
+      navigateTo("index.html");
     });
   }
 }

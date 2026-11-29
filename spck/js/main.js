@@ -3,6 +3,7 @@ import { initNavbar } from "./components/navbar.js";
 import { initFooter } from "./components/footer.js";
 import { getDatabaseService } from "./services/db-adapter.js";
 import { SEED_HISTORY_DATA } from "./data/seed-history.js";
+import { navigateTo } from "./components/page-transition.js";
 
 document.addEventListener("DOMContentLoaded", async () => {
   // Khởi tạo giao diện chung
@@ -44,7 +45,7 @@ function initHeroSearch(db) {
     e.preventDefault();
     const query = searchInput.value.trim();
     if (query) {
-      window.location.href = `search.html?q=${encodeURIComponent(query)}`;
+      navigateTo(`search.html?q=${encodeURIComponent(query)}`);
     }
   });
 
@@ -90,7 +91,7 @@ function renderSuggestions(items, container) {
   }
 
   container.innerHTML = items.map(item => `
-    <div class="suggestion-item" onclick="window.location.href='detail.html?id=${encodeURIComponent(item.id)}'">
+    <div class="suggestion-item" onclick="window.navigateTo('detail.html?id=${encodeURIComponent(item.id)}')">
       <div class="suggestion-info">
         <h5>${escapeHTML(item.title)}</h5>
         <span><i class="fa-regular fa-clock"></i> ${escapeHTML(item.yearRange || item.era)}</span>

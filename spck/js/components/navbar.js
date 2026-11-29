@@ -1,7 +1,11 @@
 // Component thanh điều hướng (Navbar) đồng bộ cho mọi trang
 import { getDatabaseService } from "../services/db-adapter.js";
+import { initPageTransitions } from "./page-transition.js";
 
 export function initNavbar(activePage = "home") {
+  // Kích hoạt hiệu ứng chuyển trang mượt mà
+  initPageTransitions();
+
   const db = getDatabaseService();
   const headerContainer = document.getElementById("site-header");
   if (!headerContainer) return;
