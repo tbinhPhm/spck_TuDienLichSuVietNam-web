@@ -3,6 +3,7 @@ import { initNavbar } from "./components/navbar.js";
 import { initFooter } from "./components/footer.js";
 import { getDatabaseService } from "./services/db-adapter.js";
 import { SEED_HISTORY_DATA } from "./data/seed-history.js";
+import { getHistoryThumbnail } from "./data/image-overrides.js";
 import { navigateTo } from "./components/page-transition.js";
 
 document.addEventListener("DOMContentLoaded", async () => {
@@ -150,7 +151,7 @@ export function renderHistoryCardHTML(item, isBookmarked = false) {
   return `
     <article class="history-card" data-id="${escapeHTML(item.id)}">
       <div class="card-thumb">
-        <img src="${escapeHTML(item.thumbnail)}" alt="${escapeHTML(item.title)}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80'">
+        <img src="${escapeHTML(getHistoryThumbnail(item))}" alt="${escapeHTML(item.title)}" loading="lazy" onerror="this.onerror=null;this.src='img/history-placeholder.svg'">
         <span class="card-era-badge">${escapeHTML(item.era)}</span>
         <button class="card-bookmark-btn ${isBookmarked ? 'active' : ''}" data-entry-id="${escapeHTML(item.id)}" title="${isBookmarked ? 'Bỏ lưu' : 'Lưu vào cẩm nang'}">
           <i class="${isBookmarked ? 'fa-solid' : 'fa-regular'} fa-bookmark"></i>

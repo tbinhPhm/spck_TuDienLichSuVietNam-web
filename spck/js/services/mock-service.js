@@ -3,6 +3,7 @@
 
 import { IStorageService } from "./storage-interface.js";
 import { SEED_HISTORY_DATA } from "../data/seed-history.js";
+import { isAdminUser } from "../config/admin-config.js";
 
 export class MockStorageService extends IStorageService {
   constructor() {
@@ -11,6 +12,7 @@ export class MockStorageService extends IStorageService {
     this.storageKeyUsers = "vn_history_users";
     this.storageKeyCurrentUser = "vn_history_current_user";
     this.storageKeyTickets = "vn_history_tickets";
+    this.storageKeyArticleRequests = "vn_history_article_change_requests";
     this.authListeners = [];
 
     this.initLocalStorage();
@@ -27,6 +29,7 @@ export class MockStorageService extends IStorageService {
     if (!localStorage.getItem(this.storageKeyTickets)) {
       localStorage.setItem(this.storageKeyTickets, JSON.stringify([]));
     }
+    if (!localStorage.getItem(this.storageKeyArticleRequests)) localStorage.setItem(this.storageKeyArticleRequests, "[]");
   }
 
   // === 1. XÁC THỰC TÀI KHOẢN (AUTHENTICATION) ===
@@ -179,6 +182,62 @@ export class MockStorageService extends IStorageService {
     const items = JSON.parse(localStorage.getItem(this.storageKeyHistory) || "[]");
     return items.filter(item => item.featured).slice(0, 6);
   }
+
+  async submitArticleChangeRequest(request) {
+    const currentUser = this.getCurrentUser();
+    if (!request.userId || !request.userEmail || currentUser?.uid !== request.userId || currentUser?.isAnonymous) throw new Error("Vui lòng đăng nhập bằng tài khoản email để gửi bài viết.");
+    if (!["create", "update", "delete"].includes(request.action)) throw new Error("Thao tác không hợp lệ.");
+    if (request.action === "update" && !(await this.getEntryById(request.entryId))) throw new Error("Không tìm thấy bài viết cần đề xuất chỉnh sửa.");
+    if (request.action === "delete" && !(await this.getEntryById(request.entryId))) throw new Error("Không tìm thấy bài viết cần đề xuất xóa.");
+    const requests = JSON.parse(localStorage.getItem(this.storageKeyArticleRequests) || "[]");
+    const record = { id: "acr_" + (globalThis.crypto?.randomUUID?.() || Date.now()), ...request, status: "pending", createdAt: new Date().toISOString() };
+    requests.unshift(record);
+    localStorage.setItem(this.storageKeyArticleRequests, JSON.stringify(requests));
+    return { success: true, id: record.id };
+  }
+
+  async getUserArticleChangeRequests(userId) {
+    return JSON.parse(localStorage.getItem(this.storageKeyArticleRequests) || "[]").filter(request => request.userId === userId);
+  }
+
+  async getAllArticleChangeRequests() {
+    if (!this.isAdminUser(this.getCurrentUser())) throw new Error("Bạn không có quyền truy cập Admin Panel.");
+    return JSON.parse(localStorage.getItem(this.storageKeyArticleRequests) || "[]");
+  }
+
+  async reviewArticleChangeRequest(requestId, decision) {
+    if (!this.isAdminUser(this.getCurrentUser())) throw new Error("Bạn không có quyền xử lý yêu cầu.");
+    if (!["approved", "rejected"].includes(decision)) throw new Error("Trạng thái xử lý không hợp lệ.");
+    const requests = JSON.parse(localStorage.getItem(this.storageKeyArticleRequests) || "[]");
+    const index = requests.findIndex(request => request.id === requestId);
+    if (index < 0) throw new Error("Không tìm thấy yêu cầu.");
+    const request = requests[index];
+    if (request.status !== "pending") throw new Error("Yêu cầu này đã được xử lý.");
+    if (decision === "approved") {
+      const entries = JSON.parse(localStorage.getItem(this.storageKeyHistory) || "[]");
+      if (request.action === "create") {
+        const id = "user-" + (globalThis.crypto?.randomUUID?.() || Date.now());
+        entries.unshift({ ...request.proposedData, id });
+      } else if (request.action === "update") {
+        const entryIndex = entries.findIndex(entry => entry.id === request.entryId);
+        if (entryIndex < 0) throw new Error("Bài viết không còn tồn tại.");
+        entries[entryIndex] = { ...entries[entryIndex], ...request.proposedData, id: request.entryId };
+      } else if (request.action === "delete") {
+        const entryIndex = entries.findIndex(entry => entry.id === request.entryId);
+        if (entryIndex < 0) throw new Error("Bài viết không còn tồn tại.");
+        entries.splice(entryIndex, 1);
+      }
+      localStorage.setItem(this.storageKeyHistory, JSON.stringify(entries));
+    }
+    request.status = decision;
+    request.reviewedAt = new Date().toISOString();
+    request.reviewedBy = this.getCurrentUser().uid;
+    requests[index] = request;
+    localStorage.setItem(this.storageKeyArticleRequests, JSON.stringify(requests));
+    return { success: true };
+  }
+
+  isAdminUser(user) { return isAdminUser(user); }
 
   // === 3. DỮ LIỆU NGƯỜI DÙNG (USER STORE) ===
 

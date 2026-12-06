@@ -1,8 +1,10 @@
 // Component thanh điều hướng (Navbar) đồng bộ cho mọi trang
 import { getDatabaseService } from "../services/db-adapter.js";
 import { initPageTransitions } from "./page-transition.js";
+import { initHistoryChatbox } from "./history-chatbox.js";
 
 export function initNavbar(activePage = "home") {
+  initHistoryChatbox();
   // Kích hoạt hiệu ứng chuyển trang mượt mà
   initPageTransitions();
 

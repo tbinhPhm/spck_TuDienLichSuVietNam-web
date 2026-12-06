@@ -3,6 +3,7 @@ import { initNavbar } from "./components/navbar.js";
 import { initFooter } from "./components/footer.js";
 import { getDatabaseService } from "./services/db-adapter.js";
 import { renderHistoryCardHTML, attachBookmarkHandlers } from "./main.js";
+import { getHistoryThumbnail } from "./data/image-overrides.js";
 
 document.addEventListener("DOMContentLoaded", async () => {
   initNavbar("search");
@@ -38,6 +39,7 @@ async function loadEntryDetail(db, entryId) {
     // Kiểm tra xem người dùng hiện tại đã bookmark chưa
     const currentUser = db.getCurrentUser();
     let isBookmarked = false;
+    const canSuggestEdit = Boolean(currentUser && !currentUser.isAnonymous);
     if (currentUser) {
       const profile = await db.getUserProfile(currentUser.uid);
       isBookmarked = Boolean(profile && profile.bookmarks && profile.bookmarks.includes(item.id));
@@ -69,11 +71,12 @@ async function loadEntryDetail(db, entryId) {
           <button id="detail-share-btn" class="btn btn-secondary btn-sm">
             <i class="fa-solid fa-share-nodes"></i> Chia sẻ sử liệu
           </button>
+          ${canSuggestEdit ? `<div style="display:flex;gap:8px"><a class="btn btn-outline btn-sm" href="contribute.html?id=${encodeURIComponent(item.id)}"><i class="fa-solid fa-pen"></i> Đề xuất chỉnh sửa</a><button id="detail-delete-btn" class="btn btn-outline btn-sm"><i class="fa-solid fa-trash"></i> Đề xuất xóa</button></div>` : ""}
         </div>
       </div>
 
       <div class="detail-hero-img">
-        <img src="${escapeHTML(item.thumbnail)}" alt="${escapeHTML(item.title)}" onerror="this.src='https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80'">
+        <img src="${escapeHTML(getHistoryThumbnail(item))}" alt="${escapeHTML(item.title)}" onerror="this.onerror=null;this.src='img/history-placeholder.svg'">
       </div>
 
       <div class="detail-summary-card">
@@ -153,6 +156,16 @@ async function loadEntryDetail(db, entryId) {
         }
       });
     }
+
+    const deleteBtn = document.getElementById("detail-delete-btn");
+    if (deleteBtn) deleteBtn.addEventListener("click", async () => {
+      if (!confirm("Gửi đề xuất xóa bài viết này tới admin? Bài viết vẫn hiển thị cho đến khi admin duyệt.")) return;
+      deleteBtn.disabled = true;
+      try {
+        await db.submitArticleChangeRequest({ action: "delete", entryId: item.id, userId: currentUser.uid, userEmail: currentUser.email, userName: currentUser.displayName || "", proposedData: null });
+        alert("Đã gửi đề xuất xóa tới admin. Bài viết vẫn được giữ đến khi yêu cầu được duyệt.");
+      } catch (error) { alert("Không gửi được đề xuất: " + error.message); deleteBtn.disabled = false; }
+    });
 
     // Tải các tư liệu liên quan cùng thời kỳ
     loadRelatedEntries(db, item.era, item.id);

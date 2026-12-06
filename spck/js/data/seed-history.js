@@ -1,4 +1,4 @@
-// Bộ dữ liệu lịch sử Việt Nam mẫu toàn diện (117+ mốc son và sự kiện lịch sử)
+// Bộ dữ liệu lịch sử Việt Nam mẫu toàn diện (155 tư liệu lịch sử)
 // Dùng để tự động khởi tạo (seed) lên Cloud Firestore hoặc chạy trong chế độ Mock/LocalStorage
 
 export const SEED_HISTORY_DATA = [
@@ -11,7 +11,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhà nước sơ khai đầu tiên của người Việt cổ, do các vua Hùng đứng đầu. Kinh tế chủ yếu là trồng lúa nước, xã hội đã có sự phân hóa giai cấp bước đầu.",
     "content": "Nhà nước sơ khai đầu tiên của người Việt cổ, do các vua Hùng đứng đầu. Kinh tế chủ yếu là trồng lúa nước, xã hội đã có sự phân hóa giai cấp bước đầu.\n\nSự kiện 'Ra đời nước Văn Lang' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Dựng nước (Văn Lang - Âu Lạc). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ra đời nước Văn Lang' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Dựng nước (Văn Lang - Âu Lạc).",
-    "thumbnail": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Trong%20dong%20Dong%20Son.jpg?width=800",
     "tags": [
       "Ra đời nước Văn Lang",
       "Thời"
@@ -33,7 +33,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Thục Phán hợp nhất Âu Việt và Lạc Việt, xây thành Cổ Loa. Quân sự phát triển với nỏ liên châu (truyền thuyết nỏ thần).",
     "content": "Thục Phán hợp nhất Âu Việt và Lạc Việt, xây thành Cổ Loa. Quân sự phát triển với nỏ liên châu (truyền thuyết nỏ thần).\n\nSự kiện 'Thành lập nước Âu Lạc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Dựng nước (Văn Lang - Âu Lạc). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập nước Âu Lạc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Dựng nước (Văn Lang - Âu Lạc).",
-    "thumbnail": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle%20de%20C%E1%BB%95%20Loa.jpg?width=800",
     "tags": [
       "Thành lập nước Âu Lạc",
       "Thời"
@@ -55,7 +55,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Triệu Đà dùng mưu Trọng Thủy - Mỵ Châu kết hợp quân sự đánh bại An Dương Vương. Âu Lạc mất độc lập.",
     "content": "Triệu Đà dùng mưu Trọng Thủy - Mỵ Châu kết hợp quân sự đánh bại An Dương Vương. Âu Lạc mất độc lập.\n\nSự kiện 'Âu Lạc bị Triệu Đà xâm chiếm' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Dựng nước (Văn Lang - Âu Lạc). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Âu Lạc bị Triệu Đà xâm chiếm' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Dựng nước (Văn Lang - Âu Lạc).",
-    "thumbnail": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Âu Lạc bị Triệu Đà xâm chiếm",
       "Thời"
@@ -77,7 +77,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Thi Sách cùng vợ là Trưng Trắc kết hào kiệt các vùng chuẩn bị nổi dậy chống ách đô hộ của Tô Định trước khi ông bị sát hại.",
     "content": "Thi Sách cùng vợ là Trưng Trắc kết hào kiệt các vùng chuẩn bị nổi dậy chống ách đô hộ của Tô Định trước khi ông bị sát hại.\n\nSự kiện 'Khởi nghĩa Chu Diên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Chu Diên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Chu Diên",
       "Thời"
@@ -99,7 +99,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Hai Bà Trưng nổi dậy chống Đông Hán, nhanh chóng chiếm 65 thành. Lập chính quyền tự chủ nhưng bị đàn áp sau 3 năm.",
     "content": "Hai Bà Trưng nổi dậy chống Đông Hán, nhanh chóng chiếm 65 thành. Lập chính quyền tự chủ nhưng bị đàn áp sau 3 năm.\n\nSự kiện 'Khởi nghĩa Hai Bà Trưng' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Hai Bà Trưng' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Hai%20ba%20trung%20Dong%20Ho%20painting.jpg?width=800",
     "tags": [
       "Khởi nghĩa Hai Bà Trưng",
       "Thời"
@@ -121,7 +121,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Lương Long lãnh đạo nhân dân khởi nghĩa chống lại ách áp bức của nhà Hán tại vùng Giao Chỉ, làm rung chuyển bộ máy cai trị của đối phương.",
     "content": "Lương Long lãnh đạo nhân dân khởi nghĩa chống lại ách áp bức của nhà Hán tại vùng Giao Chỉ, làm rung chuyển bộ máy cai trị của đối phương.\n\nSự kiện 'Khởi nghĩa Lương Long' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Lương Long' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Lương Long",
       "Thời"
@@ -143,7 +143,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Khởi nghĩa chống nhà Ngô tại Thanh Hóa. Dù thất bại nhưng thể hiện tinh thần quật cường.",
     "content": "Khởi nghĩa chống nhà Ngô tại Thanh Hóa. Dù thất bại nhưng thể hiện tinh thần quật cường.\n\nSự kiện 'Khởi nghĩa Bà Triệu' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Bà Triệu' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Bà Triệu",
       "Thời"
@@ -165,7 +165,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đánh bại nhà Lương, xưng đế. Nhà nước độc lập tồn tại gần 60 năm trước khi bị nhà Tùy xâm chiếm.",
     "content": "Đánh bại nhà Lương, xưng đế. Nhà nước độc lập tồn tại gần 60 năm trước khi bị nhà Tùy xâm chiếm.\n\nSự kiện 'Lý Bí lập nước Vạn Xuân' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Lý Bí lập nước Vạn Xuân' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Lý Bí lập nước Vạn Xuân",
       "Thời"
@@ -187,7 +187,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Triệu Quang Phục (Triệu Việt Vương) chọn đầm Dạ Trạch làm căn cứ kháng chiến du kích, đánh đuổi quân Lương, giữ vững nền độc lập cho Vạn Xuân.",
     "content": "Triệu Quang Phục (Triệu Việt Vương) chọn đầm Dạ Trạch làm căn cứ kháng chiến du kích, đánh đuổi quân Lương, giữ vững nền độc lập cho Vạn Xuân.\n\nSự kiện 'Cuộc chiến đấu của Triệu Quang Phục' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Cuộc chiến đấu của Triệu Quang Phục' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Cuộc chiến đấu của Triệu Quang Phục",
       "Thời"
@@ -209,7 +209,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Khởi nghĩa bùng nổ tại phủ Tống Bình chống lại chính sách siết chặt thuế khóa của quan đô hộ nhà Đường là Lưu Diên祐.",
     "content": "Khởi nghĩa bùng nổ tại phủ Tống Bình chống lại chính sách siết chặt thuế khóa của quan đô hộ nhà Đường là Lưu Diên祐.\n\nSự kiện 'Khởi nghĩa Lý Tự Tiên và Đinh Văn Tả' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Lý Tự Tiên và Đinh Văn Tả' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Lý Tự Tiên và Đinh Văn Tả",
       "Thời"
@@ -231,7 +231,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mai Thúc Loan (Mai Hắc Đế) lãnh đạo nhân dân khởi nghĩa chống lại ách đô hộ tàn bạo của nhà Đường, giải phóng vùng đất rộng lớn Hoan Châu.",
     "content": "Mai Thúc Loan (Mai Hắc Đế) lãnh đạo nhân dân khởi nghĩa chống lại ách đô hộ tàn bạo của nhà Đường, giải phóng vùng đất rộng lớn Hoan Châu.\n\nSự kiện 'Khởi nghĩa Mai Thúc Loan' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Mai Thúc Loan' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Mai Thúc Loan",
       "Thời"
@@ -253,7 +253,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phùng Hưng lãnh đạo cuộc đấu tranh vũ trang chống nhà Đường, chiếm thành Tống Bình, được nhân dân tôn xưng là Bố Cái Đại Vương.",
     "content": "Phùng Hưng lãnh đạo cuộc đấu tranh vũ trang chống nhà Đường, chiếm thành Tống Bình, được nhân dân tôn xưng là Bố Cái Đại Vương.\n\nSự kiện 'Khởi nghĩa Phùng Hưng' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Phùng Hưng' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Phùng Hưng",
       "Thời"
@@ -275,7 +275,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Dự Châu thứ sử Dương Thanh nổi dậy tiêu diệt quan đô hộ nhà Đường là Lý Tượng cổ, chiếm giữ thành Thăng Long trong vài năm.",
     "content": "Dự Châu thứ sử Dương Thanh nổi dậy tiêu diệt quan đô hộ nhà Đường là Lý Tượng cổ, chiếm giữ thành Thăng Long trong vài năm.\n\nSự kiện 'Khởi nghĩa Dương Thanh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Dương Thanh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Bắc thuộc & Khởi nghĩa.",
-    "thumbnail": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Dương Thanh",
       "Thời"
@@ -297,7 +297,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Khúc Thừa Dụ tận dụng nhà Đường suy yếu, tự xưng Tiết độ sứ, đặt nền móng đầu tiên cho nền độc lập tự chủ bền vững của đất nước.",
     "content": "Khúc Thừa Dụ tận dụng nhà Đường suy yếu, tự xưng Tiết độ sứ, đặt nền móng đầu tiên cho nền độc lập tự chủ bền vững của đất nước.\n\nSự kiện 'Họ Khúc giành quyền tự chủ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Họ Khúc giành quyền tự chủ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Họ Khúc giành quyền tự chủ",
       "Thời"
@@ -319,7 +319,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Khúc Hạo nối nghiệp cha, thực hiện nhiều cải cách hành chính, tô thuế tiến bộ với phương châm 'Chính sự khoan dung, giản dị'.",
     "content": "Khúc Hạo nối nghiệp cha, thực hiện nhiều cải cách hành chính, tô thuế tiến bộ với phương châm 'Chính sự khoan dung, giản dị'.\n\nSự kiện 'Khúc Hạo cải cách đất nước' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khúc Hạo cải cách đất nước' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khúc Hạo cải cách đất nước",
       "Thời"
@@ -341,7 +341,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Dương Đình Nghệ tập hợp hào kiệt, đem quân từ Thanh Hóa ra Bắc đánh tan quân Nam Hán xâm lược, khôi phục quyền tự chủ.",
     "content": "Dương Đình Nghệ tập hợp hào kiệt, đem quân từ Thanh Hóa ra Bắc đánh tan quân Nam Hán xâm lược, khôi phục quyền tự chủ.\n\nSự kiện 'Dương Đình Nghệ đánh đuổi quân Nam Hán' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Dương Đình Nghệ đánh đuổi quân Nam Hán' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Dương Đình Nghệ đánh đuổi quân Nam Hán",
       "Thời"
@@ -363,7 +363,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Ngô Quyền dùng chiến thuật cắm cọc gỗ dưới lòng sông, dụ quân Nam Hán vào lúc triều lên rồi phản công khi nước rút. Quân Nam Hán bị tiêu diệt gần như toàn bộ, tướng Hoằng Tháo tử trận. Kết thúc 1000 năm Bắc thuộc.",
     "content": "Ngô Quyền dùng chiến thuật cắm cọc gỗ dưới lòng sông, dụ quân Nam Hán vào lúc triều lên rồi phản công khi nước rút. Quân Nam Hán bị tiêu diệt gần như toàn bộ, tướng Hoằng Tháo tử trận. Kết thúc 1000 năm Bắc thuộc.\n\nSự kiện 'Chiến thắng Bạch Đằng của Ngô Quyền' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Bạch Đằng của Ngô Quyền' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ng%C3%B4%20Quy%E1%BB%81n%20%C4%91%E1%BA%A1i%20ph%C3%A1%20qu%C3%A2n%20Nam%20H%C3%A1n%20tr%C3%AAn%20s%C3%B4ng%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng.jpg?width=800",
     "tags": [
       "Chiến thắng Bạch Đằng của Ngô Quyền",
       "Thời"
@@ -385,7 +385,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Ngô Quyền lên ngôi, đóng đô ở Cổ Loa, thiết lập bộ máy triều đình mới, chính thức mở ra kỷ nguyên độc lập lâu dài của Việt Nam.",
     "content": "Ngô Quyền lên ngôi, đóng đô ở Cổ Loa, thiết lập bộ máy triều đình mới, chính thức mở ra kỷ nguyên độc lập lâu dài của Việt Nam.\n\nSự kiện 'Ngô Quyền xưng vương lập quốc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ngô Quyền xưng vương lập quốc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ngô Quyền xưng vương lập quốc",
       "Thời"
@@ -407,7 +407,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Dẹp loạn 12 sứ quân, lập nước Đại Cồ Việt, xây dựng nhà nước phong kiến trung ương tập quyền.",
     "content": "Dẹp loạn 12 sứ quân, lập nước Đại Cồ Việt, xây dựng nhà nước phong kiến trung ương tập quyền.\n\nSự kiện 'Đinh Bộ Lĩnh thống nhất đất nước' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đinh Bộ Lĩnh thống nhất đất nước' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuongdaidinhtienhoangde2.JPG?width=800",
     "tags": [
       "Đinh Bộ Lĩnh thống nhất đất nước",
       "Thời"
@@ -429,7 +429,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Lê Hoàn chỉ huy đánh bại quân Tống năm 981. Sử dụng chiến thuật phòng thủ kết hợp phản công, bảo vệ nền độc lập.",
     "content": "Lê Hoàn chỉ huy đánh bại quân Tống năm 981. Sử dụng chiến thuật phòng thủ kết hợp phản công, bảo vệ nền độc lập.\n\nSự kiện 'Kháng chiến chống Tống lần 1' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Độc lập Tự chủ. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Kháng chiến chống Tống lần 1' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Độc lập Tự chủ.",
-    "thumbnail": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Kháng chiến chống Tống lần 1",
       "Thời"
@@ -451,7 +451,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Dời đô từ Hoa Lư ra Thăng Long, tạo điều kiện phát triển lâu dài.",
     "content": "Dời đô từ Hoa Lư ra Thăng Long, tạo điều kiện phát triển lâu dài.\n\nSự kiện 'Lý Công Uẩn dời đô' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lý (1009 - 1225). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Lý Công Uẩn dời đô' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lý (1009 - 1225).",
-    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ly%20Cong%20Uan%20(BN).jpg?width=800",
     "tags": [
       "Lý Công Uẩn dời đô",
       "Triều"
@@ -473,7 +473,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Lý Thái Tông cho biên soạn và ban hành Hình thư, bộ luật văn bản đầu tiên mang tính chính thống của nước ta.",
     "content": "Vua Lý Thái Tông cho biên soạn và ban hành Hình thư, bộ luật văn bản đầu tiên mang tính chính thống của nước ta.\n\nSự kiện 'Ban hành bộ luật Hình thư' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lý (1009 - 1225). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ban hành bộ luật Hình thư' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lý (1009 - 1225).",
-    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ban hành bộ luật Hình thư",
       "Triều"
@@ -495,7 +495,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Lý Thánh Tông cho xây dựng Văn Miếu tại Thăng Long để thờ các bậc thánh hiền và làm nơi học tập cho thái tử.",
     "content": "Vua Lý Thánh Tông cho xây dựng Văn Miếu tại Thăng Long để thờ các bậc thánh hiền và làm nơi học tập cho thái tử.\n\nSự kiện 'Xây dựng Văn Miếu' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lý (1009 - 1225). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Xây dựng Văn Miếu' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lý (1009 - 1225).",
-    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Xây dựng Văn Miếu",
       "Triều"
@@ -517,7 +517,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhà Lý tổ chức khoa thi Tam trường (Minh kinh bác học) đầu tiên trong lịch sử để tuyển chọn nhân tài, Lê Văn Thịnh đỗ đầu.",
     "content": "Nhà Lý tổ chức khoa thi Tam trường (Minh kinh bác học) đầu tiên trong lịch sử để tuyển chọn nhân tài, Lê Văn Thịnh đỗ đầu.\n\nSự kiện 'Mở khoa thi Nho học đầu tiên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lý (1009 - 1225). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Mở khoa thi Nho học đầu tiên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lý (1009 - 1225).",
-    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Mở khoa thi Nho học đầu tiên",
       "Triều"
@@ -539,7 +539,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Lý Thường Kiệt chủ động đánh trước vào Ung Châu, sau đó phòng thủ trên sông Như Nguyệt. Chiến thắng quan trọng, giữ vững độc lập.",
     "content": "Lý Thường Kiệt chủ động đánh trước vào Ung Châu, sau đó phòng thủ trên sông Như Nguyệt. Chiến thắng quan trọng, giữ vững độc lập.\n\nSự kiện 'Kháng chiến chống Tống thời Lý' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lý (1009 - 1225). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Kháng chiến chống Tống thời Lý' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lý (1009 - 1225).",
-    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Kháng chiến chống Tống thời Lý",
       "Triều"
@@ -561,7 +561,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Lý Nhân Tông cho xây dựng Quốc Tử Giám kế bên Văn Miếu, được coi là trường đại học quốc gia đầu tiên tại Việt Nam.",
     "content": "Vua Lý Nhân Tông cho xây dựng Quốc Tử Giám kế bên Văn Miếu, được coi là trường đại học quốc gia đầu tiên tại Việt Nam.\n\nSự kiện 'Thành lập Quốc Tử Giám' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lý (1009 - 1225). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Quốc Tử Giám' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lý (1009 - 1225).",
-    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Quốc Tử Giám",
       "Triều"
@@ -583,7 +583,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhà Trần thay nhà Lý, tiếp tục củng cố đất nước.",
     "content": "Nhà Trần thay nhà Lý, tiếp tục củng cố đất nước.\n\nSự kiện 'Thành lập nhà Trần' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập nhà Trần' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập nhà Trần",
       "Triều"
@@ -605,7 +605,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhà Trần ban hành bộ luật mới nhằm củng cố pháp chế phong kiến tập quyền và khẳng định quyền sở hữu tư sản.",
     "content": "Nhà Trần ban hành bộ luật mới nhằm củng cố pháp chế phong kiến tập quyền và khẳng định quyền sở hữu tư sản.\n\nSự kiện 'Ban hành bộ luật Quốc triều hình luật thời Trần' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ban hành bộ luật Quốc triều hình luật thời Trần' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ban hành bộ luật Quốc triều hình luật thời Trần",
       "Triều"
@@ -627,7 +627,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân Trần chủ động rút lui chiến lược, sau đó phản công tại Đông Bộ Đầu. Quân Nguyên thất bại nặng nề.",
     "content": "Quân Trần chủ động rút lui chiến lược, sau đó phản công tại Đông Bộ Đầu. Quân Nguyên thất bại nặng nề.\n\nSự kiện 'Kháng chiến chống Nguyên lần 1' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Kháng chiến chống Nguyên lần 1' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Kháng chiến chống Nguyên lần 1",
       "Triều"
@@ -649,7 +649,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Trần Thánh Tông triệu tập các bậc phụ lão trong cả nước về kinh đô để trưng cầu dân ý, thể hiện quyết tâm đồng lòng kháng chiến chống quân Nguyên.",
     "content": "Vua Trần Thánh Tông triệu tập các bậc phụ lão trong cả nước về kinh đô để trưng cầu dân ý, thể hiện quyết tâm đồng lòng kháng chiến chống quân Nguyên.\n\nSự kiện 'Hội nghị Diên Hồng' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Hội nghị Diên Hồng' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Hội nghị Diên Hồng",
       "Triều"
@@ -671,7 +671,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Áp dụng chiến thuật 'vườn không nhà trống'. Quân Nguyên thiếu lương, bị phản công mạnh tại Chương Dương, Hàm Tử, Tây Kết và thất bại hoàn toàn.",
     "content": "Áp dụng chiến thuật 'vườn không nhà trống'. Quân Nguyên thiếu lương, bị phản công mạnh tại Chương Dương, Hàm Tử, Tây Kết và thất bại hoàn toàn.\n\nSự kiện 'Kháng chiến chống Nguyên lần 2' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Kháng chiến chống Nguyên lần 2' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Kháng chiến chống Nguyên lần 2",
       "Triều"
@@ -693,7 +693,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Trần Hưng Đạo dùng lại chiến thuật cọc gỗ, tiêu diệt toàn bộ đoàn thuyền chiến và thuyền lương của quân Nguyên dưới sự chỉ huy của Ô Mã Nhi. Quân Nguyên rút lui hoàn toàn.",
     "content": "Trần Hưng Đạo dùng lại chiến thuật cọc gỗ, tiêu diệt toàn bộ đoàn thuyền chiến và thuyền lương của quân Nguyên dưới sự chỉ huy của Ô Mã Nhi. Quân Nguyên rút lui hoàn toàn.\n\nSự kiện 'Chiến thắng Bạch Đằng lần 3' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Bạch Đằng lần 3' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/C%E1%BB%8Dc%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng.jpg?width=800",
     "tags": [
       "Chiến thắng Bạch Đằng lần 3",
       "Triều"
@@ -715,7 +715,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Sau khi nhường ngôi, thượng hoàng Trần Nhân Tông xuất gia tu hành tại núi Yên Tử, khai sinh dòng thiền mang đậm bản sắc văn hóa Việt.",
     "content": "Sau khi nhường ngôi, thượng hoàng Trần Nhân Tông xuất gia tu hành tại núi Yên Tử, khai sinh dòng thiền mang đậm bản sắc văn hóa Việt.\n\nSự kiện 'Trần Nhân Tông sáng lập Thiền phái Trúc Lâm' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Trần (1225 - 1400). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Trần Nhân Tông sáng lập Thiền phái Trúc Lâm' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Trần (1225 - 1400).",
-    "thumbnail": "https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Trần Nhân Tông sáng lập Thiền phái Trúc Lâm",
       "Triều"
@@ -737,7 +737,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Hồ Nguyên Trừng cải tiến và chế tạo thành công súng thần cơ (hỏa pháo cải tiến cải tiến kỹ thuật lớn) đạt uy lực quân sự vượt trội lúc bấy giờ.",
     "content": "Hồ Nguyên Trừng cải tiến và chế tạo thành công súng thần cơ (hỏa pháo cải tiến cải tiến kỹ thuật lớn) đạt uy lực quân sự vượt trội lúc bấy giờ.\n\nSự kiện 'Chế tạo súng thần cơ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chế tạo súng thần cơ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chế tạo súng thần cơ",
       "Nhà"
@@ -759,7 +759,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Hồ Quý Ly truất ngôi nhà Trần, lập ra nhà Hồ, thực hiện đổi tiền giấy, hạn điền, hạn nô nhưng chưa đạt hiệu quả đồng thuận toàn dân.",
     "content": "Hồ Quý Ly truất ngôi nhà Trần, lập ra nhà Hồ, thực hiện đổi tiền giấy, hạn điền, hạn nô nhưng chưa đạt hiệu quả đồng thuận toàn dân.\n\nSự kiện 'Nhà Hồ cải cách' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nhà Hồ cải cách' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nhà Hồ cải cách",
       "Nhà"
@@ -781,7 +781,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhà Minh xâm lược nước ta, áp dụng chính sách đồng hóa tàn bạo, bóc lột tài nguyên thô bạo và đàn áp dã man các phong trào kháng chiến.",
     "content": "Nhà Minh xâm lược nước ta, áp dụng chính sách đồng hóa tàn bạo, bóc lột tài nguyên thô bạo và đàn áp dã man các phong trào kháng chiến.\n\nSự kiện 'Nhà Minh đô hộ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nhà Minh đô hộ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nhà Minh đô hộ",
       "Nhà"
@@ -803,7 +803,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Lê Lợi lãnh đạo khởi nghĩa chống quân Minh tại vùng núi Thanh Hóa, sử dụng chiến thuật du kích, đánh lâu dài xoay chuyển cục diện đất nước.",
     "content": "Lê Lợi lãnh đạo khởi nghĩa chống quân Minh tại vùng núi Thanh Hóa, sử dụng chiến thuật du kích, đánh lâu dài xoay chuyển cục diện đất nước.\n\nSự kiện 'Khởi nghĩa Lam Sơn' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Lam Sơn' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Khoi%20nghia%20lam%20son%20500%2001%20(1)%20(Copy).jpg?width=800",
     "tags": [
       "Khởi nghĩa Lam Sơn",
       "Nhà"
@@ -825,7 +825,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân Lam Sơn phục kích tiêu diệt toàn bộ viện binh nhà Minh do Liễu Thăng chỉ huy. Hơn 10 vạn quân Minh bị tiêu diệt hoặc bắt sống, buộc địch phải ký hòa ước rút quân.",
     "content": "Quân Lam Sơn phục kích tiêu diệt toàn bộ viện binh nhà Minh do Liễu Thăng chỉ huy. Hơn 10 vạn quân Minh bị tiêu diệt hoặc bắt sống, buộc địch phải ký hòa ước rút quân.\n\nSự kiện 'Trận Chi Lăng - Xương Giang' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Trận Chi Lăng - Xương Giang' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Nhà Hồ & Thời thuộc Minh (1400 - 1427).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Trận Chi Lăng",
       "Xương Giang",
@@ -848,7 +848,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Thay lời Lê Lợi, Nguyễn Trãi viết bản tuyên ngôn độc lập thứ hai, tổng kết cuộc kháng chiến chống Minh thắng lợi hiển hách.",
     "content": "Thay lời Lê Lợi, Nguyễn Trãi viết bản tuyên ngôn độc lập thứ hai, tổng kết cuộc kháng chiến chống Minh thắng lợi hiển hách.\n\nSự kiện 'Nguyễn Trãi viết Bình Ngô Đại Cáo' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lê Sơ (1428 - 1527). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nguyễn Trãi viết Bình Ngô Đại Cáo' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lê Sơ (1428 - 1527).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Nguyen%20Trai.jpg?width=800",
     "tags": [
       "Nguyễn Trãi viết Bình Ngô Đại Cáo",
       "Triều"
@@ -870,7 +870,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Lê Thánh Tông ra lệnh dựng các tấm bia đá đầu tiên khắc tên các nhà khoa bảng đỗ đạt từ khoa thi 1442 nhằm vinh danh nhân tài.",
     "content": "Vua Lê Thánh Tông ra lệnh dựng các tấm bia đá đầu tiên khắc tên các nhà khoa bảng đỗ đạt từ khoa thi 1442 nhằm vinh danh nhân tài.\n\nSự kiện 'Dựng bia Tiến sĩ đầu tiên tại Văn Miếu' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lê Sơ (1428 - 1527). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Dựng bia Tiến sĩ đầu tiên tại Văn Miếu' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lê Sơ (1428 - 1527).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Dựng bia Tiến sĩ đầu tiên tại Văn Miếu",
       "Triều"
@@ -892,7 +892,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Thời kỳ đỉnh cao dưới sự trị vì của vua Lê Thánh Tông, ban hành bộ luật Hồng Đức, mở rộng bờ cõi, phát triển mạnh văn hóa và kinh tế.",
     "content": "Thời kỳ đỉnh cao dưới sự trị vì của vua Lê Thánh Tông, ban hành bộ luật Hồng Đức, mở rộng bờ cõi, phát triển mạnh văn hóa và kinh tế.\n\nSự kiện 'Nhà Lê sơ hưng thịnh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Lê Sơ (1428 - 1527). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nhà Lê sơ hưng thịnh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Lê Sơ (1428 - 1527).",
-    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nhà Lê sơ hưng thịnh",
       "Triều"
@@ -914,7 +914,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Thời kỳ nội chiến chia cắt đất nước giữa nhà Mạc (Bắc triều) và nhà Lê trung hưng dưới sự phò tá của họ Trịnh (Nam triều).",
     "content": "Thời kỳ nội chiến chia cắt đất nước giữa nhà Mạc (Bắc triều) và nhà Lê trung hưng dưới sự phò tá của họ Trịnh (Nam triều).\n\nSự kiện 'Nam - Bắc triều' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nam - Bắc triều' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn.",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nam",
       "Bắc triều",
@@ -937,7 +937,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Hoàng vào trấn thủ Thuận Hóa, mở đầu cho công cuộc khẩn hoang, phát triển kinh tế và mở rộng bờ cõi về phía Nam của các chúa Nguyễn.",
     "content": "Nguyễn Hoàng vào trấn thủ Thuận Hóa, mở đầu cho công cuộc khẩn hoang, phát triển kinh tế và mở rộng bờ cõi về phía Nam của các chúa Nguyễn.\n\nSự kiện 'Nguyễn Hoàng vào Quảng Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nguyễn Hoàng vào Quảng Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn.",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nguyễn Hoàng vào Quảng Nam",
       "Thời"
@@ -959,7 +959,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Xung đột vũ trang bùng nổ giữa hai tập đoàn phong kiến chúa Trịnh (Đàng Ngoài) và chúa Nguyễn (Đàng Trong), lấy sông Gianh làm giới tuyến chia cắt.",
     "content": "Xung đột vũ trang bùng nổ giữa hai tập đoàn phong kiến chúa Trịnh (Đàng Ngoài) và chúa Nguyễn (Đàng Trong), lấy sông Gianh làm giới tuyến chia cắt.\n\nSự kiện 'Trịnh - Nguyễn phân tranh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Trịnh - Nguyễn phân tranh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn.",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Trịnh",
       "Nguyễn phân tranh",
@@ -982,7 +982,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Hữu Cảnh vào kinh lý phía Nam, thiết lập hệ thống hành chính chính thức cho vùng đất Sài Gòn - Gia Định.",
     "content": "Nguyễn Hữu Cảnh vào kinh lý phía Nam, thiết lập hệ thống hành chính chính thức cho vùng đất Sài Gòn - Gia Định.\n\nSự kiện 'Thành lập phủ Gia Định' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập phủ Gia Định' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời kỳ Nam - Bắc Triều & Trịnh - Nguyễn.",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập phủ Gia Định",
       "Thời"
@@ -1004,7 +1004,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Ba anh em Tây Sơn (Nhân, Nhạc, Huệ) nổi dậy lật đổ chúa Nguyễn ở Đàng Trong, sau đó diệt chúa Trịnh ở Đàng Ngoài, thống nhất đất nước.",
     "content": "Ba anh em Tây Sơn (Nhân, Nhạc, Huệ) nổi dậy lật đổ chúa Nguyễn ở Đàng Trong, sau đó diệt chúa Trịnh ở Đàng Ngoài, thống nhất đất nước.\n\nSự kiện 'Khởi nghĩa Tây Sơn' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Tây Sơn (1778 - 1802). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Tây Sơn' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Tây Sơn (1778 - 1802).",
-    "thumbnail": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Tây Sơn",
       "Triều"
@@ -1026,7 +1026,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Huệ phục kích tiêu diệt hoàn toàn 5 vạn quân xiêm xâm lược trên sông Tiền. Trận thủy chiến thần tốc, vang dội bảo vệ bờ cõi phía Nam.",
     "content": "Nguyễn Huệ phục kích tiêu diệt hoàn toàn 5 vạn quân xiêm xâm lược trên sông Tiền. Trận thủy chiến thần tốc, vang dội bảo vệ bờ cõi phía Nam.\n\nSự kiện 'Chiến thắng Rạch Gầm - Xoài Mút' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Tây Sơn (1778 - 1802). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Rạch Gầm - Xoài Mút' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Tây Sơn (1778 - 1802).",
-    "thumbnail": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Rạch Gầm",
       "Xoài Mút",
@@ -1049,7 +1049,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quang Trung hành quân thần tốc ra Bắc, đánh tan 29 vạn quân Thanh xâm lược vào dịp Tết Kỷ Dậu, giải phóng Thăng Long.",
     "content": "Quang Trung hành quân thần tốc ra Bắc, đánh tan 29 vạn quân Thanh xâm lược vào dịp Tết Kỷ Dậu, giải phóng Thăng Long.\n\nSự kiện 'Chiến thắng Ngọc Hồi - Đống Đa' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Tây Sơn (1778 - 1802). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Ngọc Hồi - Đống Đa' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Tây Sơn (1778 - 1802).",
-    "thumbnail": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Battle%20at%20Ngoc%20Hoi%2C%20Qing%20invaders%20were%20defeated%20by%20the%20Quang%20Trung%20King%20(1789%20AD)%20-%20National%20Museum%20of%20Vietnamese%20History%20-%20Hanoi%2C%20Vietnam%20-%20DSC05678.JPG?width=800",
     "tags": [
       "Chiến thắng Ngọc Hồi",
       "Đống Đa",
@@ -1072,7 +1072,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Ánh lên ngôi hoàng đế (Gia Long), đóng đô ở Huế, hoàn thành thống nhất lãnh thổ từ Bắc chí Nam.",
     "content": "Nguyễn Ánh lên ngôi hoàng đế (Gia Long), đóng đô ở Huế, hoàn thành thống nhất lãnh thổ từ Bắc chí Nam.\n\nSự kiện 'Nhà Nguyễn thành lập' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nhà Nguyễn thành lập' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nhà Nguyễn thành lập",
       "Triều"
@@ -1094,7 +1094,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Gia Long chính thức chọn quốc hiệu nước ta là Việt Nam sau khi nhận tuyên phong từ triều đình nhà Thanh.",
     "content": "Vua Gia Long chính thức chọn quốc hiệu nước ta là Việt Nam sau khi nhận tuyên phong từ triều đình nhà Thanh.\n\nSự kiện 'Đổi tên nước thành Việt Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đổi tên nước thành Việt Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đổi tên nước thành Việt Nam",
       "Triều"
@@ -1116,7 +1116,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhà Nguyễn ban hành Hoàng triều luật lệ (luật Gia Long), bộ luật chính thức áp dụng cho toàn quốc để củng cố bộ máy quân chủ chuyên chế.",
     "content": "Nhà Nguyễn ban hành Hoàng triều luật lệ (luật Gia Long), bộ luật chính thức áp dụng cho toàn quốc để củng cố bộ máy quân chủ chuyên chế.\n\nSự kiện 'Ban hành luật Gia Long' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ban hành luật Gia Long' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ban hành luật Gia Long",
       "Triều"
@@ -1138,7 +1138,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Minh Mạng xóa bỏ các đơn vị trấn, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên, thống nhất hệ thống hành chính trung ương.",
     "content": "Vua Minh Mạng xóa bỏ các đơn vị trấn, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên, thống nhất hệ thống hành chính trung ương.\n\nSự kiện 'Cuộc cải cách hành chính của vua Minh Mạng' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Cuộc cải cách hành chính của vua Minh Mạng' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Cuộc cải cách hành chính của vua Minh Mạng",
       "Triều"
@@ -1160,7 +1160,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Lê Văn Khôi lãnh đạo binh lính nổi dậy chiếm thành Phiên An (Gia Định) chống lại triều đình Minh Mạng, kéo dài trong 2 năm.",
     "content": "Lê Văn Khôi lãnh đạo binh lính nổi dậy chiếm thành Phiên An (Gia Định) chống lại triều đình Minh Mạng, kéo dài trong 2 năm.\n\nSự kiện 'Khởi nghĩa Lê Văn Khôi' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Lê Văn Khôi' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Lê Văn Khôi",
       "Triều"
@@ -1182,7 +1182,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Minh Mạng quyết định đổi quốc hiệu nước ta từ Việt Nam thành Đại Nam nhằm khẳng định chủ quyền độc lập mạnh mẽ.",
     "content": "Vua Minh Mạng quyết định đổi quốc hiệu nước ta từ Việt Nam thành Đại Nam nhằm khẳng định chủ quyền độc lập mạnh mẽ.\n\nSự kiện 'Đổi quốc hiệu thành Đại Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đổi quốc hiệu thành Đại Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đổi quốc hiệu thành Đại Nam",
       "Triều"
@@ -1204,7 +1204,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Liên quân Pháp - Tây Ban Nha nổ súng tấn công bán đảo Đà Nẵng, mở đầu quá trình xâm lược và áp đặt chế độ thuộc địa.",
     "content": "Liên quân Pháp - Tây Ban Nha nổ súng tấn công bán đảo Đà Nẵng, mở đầu quá trình xâm lược và áp đặt chế độ thuộc địa.\n\nSự kiện 'Pháp xâm lược Việt Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Pháp xâm lược Việt Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Pháp xâm lược Việt Nam",
       "Triều"
@@ -1226,7 +1226,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Trung Trực lãnh đạo nghĩa quân đốt cháy tàu chiến Espérance (Hy Vọng) của Pháp trên sông Nhật Tảo, gây tiếng vang lớn.",
     "content": "Nguyễn Trung Trực lãnh đạo nghĩa quân đốt cháy tàu chiến Espérance (Hy Vọng) của Pháp trên sông Nhật Tảo, gây tiếng vang lớn.\n\nSự kiện 'Khởi nghĩa Nguyễn Trung Trực' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Nguyễn Trung Trực' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Nguyễn Trung Trực",
       "Triều"
@@ -1248,7 +1248,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Triều đình nhà Nguyễn ký hiệp ước nhượng 3 tỉnh miền Đông Nam Kỳ (Gia Định, Định Tường, Biên Hòa) và đảo Côn Lôn cho Pháp.",
     "content": "Triều đình nhà Nguyễn ký hiệp ước nhượng 3 tỉnh miền Đông Nam Kỳ (Gia Định, Định Tường, Biên Hòa) và đảo Côn Lôn cho Pháp.\n\nSự kiện 'Ký kết Hiệp ước Nhâm Tuất' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ký kết Hiệp ước Nhâm Tuất' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ký kết Hiệp ước Nhâm Tuất",
       "Triều"
@@ -1270,7 +1270,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Gia Định Báo - tờ báo phát hành bằng chữ Quốc ngữ đầu tiên xuất hiện tại Sài Gòn, mở đầu nền báo chí hiện đại nước ta.",
     "content": "Gia Định Báo - tờ báo phát hành bằng chữ Quốc ngữ đầu tiên xuất hiện tại Sài Gòn, mở đầu nền báo chí hiện đại nước ta.\n\nSự kiện 'Tờ báo quốc ngữ đầu tiên Gia Định Báo xuất bản' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Tờ báo quốc ngữ đầu tiên Gia Định Báo xuất bản' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Tờ báo quốc ngữ đầu tiên Gia Định Báo xuất bản",
       "Triều"
@@ -1292,7 +1292,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân cờ đen phối hợp quân triều đình phục kích tiêu diệt đại úy Pháp Francis Garnier tại Cầu Giấy (Hà Nội).",
     "content": "Quân cờ đen phối hợp quân triều đình phục kích tiêu diệt đại úy Pháp Francis Garnier tại Cầu Giấy (Hà Nội).\n\nSự kiện 'Chiến thắng Cầu Giấy lần thứ nhất' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Cầu Giấy lần thứ nhất' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Cầu Giấy lần thứ nhất",
       "Triều"
@@ -1314,7 +1314,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân dân ta tiếp tục tiêu diệt sĩ quan chỉ huy cao cấp của Pháp là Henri Rivière cũng tại khu vực Cầu Giấy.",
     "content": "Quân dân ta tiếp tục tiêu diệt sĩ quan chỉ huy cao cấp của Pháp là Henri Rivière cũng tại khu vực Cầu Giấy.\n\nSự kiện 'Chiến thắng Cầu Giấy lần thứ hai' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Cầu Giấy lần thứ hai' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Cầu Giấy lần thứ hai",
       "Triều"
@@ -1336,7 +1336,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Triều đình nhà Nguyễn ký hiệp ước với Pháp, chính thức thừa nhận nền bảo hộ của Pháp trên toàn bộ lãnh thổ Việt Nam.",
     "content": "Triều đình nhà Nguyễn ký hiệp ước với Pháp, chính thức thừa nhận nền bảo hộ của Pháp trên toàn bộ lãnh thổ Việt Nam.\n\nSự kiện 'Ký kết Hiệp ước Patenôtre' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ký kết Hiệp ước Patenôtre' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ký kết Hiệp ước Patenôtre",
       "Triều"
@@ -1358,7 +1358,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Sau sự kiện kinh thành Huế, Thượng thư Bộ Binh Tôn Thất Thuyết hạ chiếu Cần Vương nhân danh vua Hàm Nghi, kêu gọi văn thân sĩ phu giúp vua cứu nước.",
     "content": "Sau sự kiện kinh thành Huế, Thượng thư Bộ Binh Tôn Thất Thuyết hạ chiếu Cần Vương nhân danh vua Hàm Nghi, kêu gọi văn thân sĩ phu giúp vua cứu nước.\n\nSự kiện 'Phong trào Cần Vương bùng nổ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào Cần Vương bùng nổ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Chieu%20Can%20Vuong.jpg?width=800",
     "tags": [
       "Phong trào Cần Vương bùng nổ",
       "Triều"
@@ -1380,7 +1380,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc khởi nghĩa lớn trong phong trào Cần Vương dựa vào hệ thống chiến lũy kiên cố tại Thanh Hóa do Đinh Công Tráng chỉ huy.",
     "content": "Cuộc khởi nghĩa lớn trong phong trào Cần Vương dựa vào hệ thống chiến lũy kiên cố tại Thanh Hóa do Đinh Công Tráng chỉ huy.\n\nSự kiện 'Khởi nghĩa Ba Đình' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Ba Đình' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Ba Đình",
       "Triều"
@@ -1402,7 +1402,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Một trong các cuộc khởi nghĩa lớn của phong trào Cần Vương vùng đồng bằng Bắc Bộ, áp dụng xuất sắc chiến thuật du kích sông nước.",
     "content": "Một trong các cuộc khởi nghĩa lớn của phong trào Cần Vương vùng đồng bằng Bắc Bộ, áp dụng xuất sắc chiến thuật du kích sông nước.\n\nSự kiện 'Khởi nghĩa Bãi Sậy' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Bãi Sậy' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Bãi Sậy",
       "Triều"
@@ -1424,7 +1424,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc khởi nghĩa tiêu biểu và kéo dài nhất trong phong trào Cần Vương, do Phan Đình Phùng lãnh đạo tại vùng núi Hà Tĩnh.",
     "content": "Cuộc khởi nghĩa tiêu biểu và kéo dài nhất trong phong trào Cần Vương, do Phan Đình Phùng lãnh đạo tại vùng núi Hà Tĩnh.\n\nSự kiện 'Khởi nghĩa Hương Khê' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Hương Khê' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Hương Khê",
       "Triều"
@@ -1446,7 +1446,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Khởi nghĩa vũ trang của phong trào nông dân Yên Thế do Hoàng Hoa Thám (Đề Thám) lãnh đạo, kiên cường chống Pháp suốt gần 30 năm.",
     "content": "Khởi nghĩa vũ trang của phong trào nông dân Yên Thế do Hoàng Hoa Thám (Đề Thám) lãnh đạo, kiên cường chống Pháp suốt gần 30 năm.\n\nSự kiện 'Khởi nghĩa Yên Thế' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Yên Thế' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Yên Thế",
       "Triều"
@@ -1468,7 +1468,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Toàn quyền Paul Doumer đẩy mạnh chương trình khai thác thuộc địa quy mô lớn của Pháp nhằm vơ vét tài nguyên và bóc lột nhân công.",
     "content": "Toàn quyền Paul Doumer đẩy mạnh chương trình khai thác thuộc địa quy mô lớn của Pháp nhằm vơ vét tài nguyên và bóc lột nhân công.\n\nSự kiện 'Khai thác thuộc địa lần thứ nhất' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khai thác thuộc địa lần thứ nhất' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khai thác thuộc địa lần thứ nhất",
       "Triều"
@@ -1490,7 +1490,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cầu Long Biên (lúc đó mang tên cầu Doumer) chính thức thông xe qua sông Hồng, một công trình giao thông trọng điểm thời thuộc địa.",
     "content": "Cầu Long Biên (lúc đó mang tên cầu Doumer) chính thức thông xe qua sông Hồng, một công trình giao thông trọng điểm thời thuộc địa.\n\nSự kiện 'Khánh thành cầu Long Biên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khánh thành cầu Long Biên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khánh thành cầu Long Biên",
       "Triều"
@@ -1512,7 +1512,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phong trào đổi mới tư tưởng do Phan Bội Châu khởi xướng, đưa thanh niên Việt Nam sang Nhật Bản học tập kiến thức để về cứu nước.",
     "content": "Phong trào đổi mới tư tưởng do Phan Bội Châu khởi xướng, đưa thanh niên Việt Nam sang Nhật Bản học tập kiến thức để về cứu nước.\n\nSự kiện 'Phong trào Đông Du' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào Đông Du' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phong trào Đông Du",
       "Triều"
@@ -1534,7 +1534,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc vận động cải cách văn hóa, xã hội, thúc đẩy thực nghiệp và nâng cao dân trí do Phan Châu Trinh khởi xướng tại Trung Kỳ.",
     "content": "Cuộc vận động cải cách văn hóa, xã hội, thúc đẩy thực nghiệp và nâng cao dân trí do Phan Châu Trinh khởi xướng tại Trung Kỳ.\n\nSự kiện 'Phong trào Duy Tân' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào Duy Tân' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phong trào Duy Tân",
       "Triều"
@@ -1556,7 +1556,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Trường học cách mạng do Lương Văn Can, Nguyễn Quyền thành lập tại Hà Nội nhằm truyền bá chữ Quốc ngữ và tư tưởng tiến bộ miễn phí.",
     "content": "Trường học cách mạng do Lương Văn Can, Nguyễn Quyền thành lập tại Hà Nội nhằm truyền bá chữ Quốc ngữ và tư tưởng tiến bộ miễn phí.\n\nSự kiện 'Thành lập Đông Kinh Nghĩa Thục' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Đông Kinh Nghĩa Thục' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Đông Kinh Nghĩa Thục",
       "Triều"
@@ -1578,7 +1578,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nông dân Trung Kỳ đồng loạt nổi dậy biểu tình phản đối sưu cao thuế nặng của thực dân Pháp và triều đình phong kiến tay sai.",
     "content": "Nông dân Trung Kỳ đồng loạt nổi dậy biểu tình phản đối sưu cao thuế nặng của thực dân Pháp và triều đình phong kiến tay sai.\n\nSự kiện 'Phong trào chống thuế ở Trung Kỳ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào chống thuế ở Trung Kỳ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phong trào chống thuế ở Trung Kỳ",
       "Triều"
@@ -1600,7 +1600,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Người thanh niên Nguyễn Tất Thành rời bến cảng Nhà Rồng trên con tàu Đô đốc Latouche-Tréville, bắt đầu hành trình tìm đường giải phóng dân tộc.",
     "content": "Người thanh niên Nguyễn Tất Thành rời bến cảng Nhà Rồng trên con tàu Đô đốc Latouche-Tréville, bắt đầu hành trình tìm đường giải phóng dân tộc.\n\nSự kiện 'Nguyễn Tất Thành ra đi tìm đường cứu nước' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nguyễn Tất Thành ra đi tìm đường cứu nước' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C6%B0%E1%BB%A3ng%20Nguy%E1%BB%85n%20%C3%81i%20Qu%E1%BB%91c%20-%20Nguy%E1%BB%85n%20T%E1%BA%A5t%20Th%C3%A0nh%20-%20Nh%C3%A0%20t%C6%B0%E1%BB%9Fng%20ni%E1%BB%87m%20B%E1%BA%BFn%20Nh%C3%A0%20R%E1%BB%93ng.JPG?width=800",
     "tags": [
       "Nguyễn Tất Thành ra đi tìm đường cứu nước",
       "Triều"
@@ -1622,7 +1622,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Vua Duy Tân phối hợp với các sĩ phu Việt Nam Quang phục Hội (Thái Phiên, Trần Cao Vân) lập kế hoạch khởi nghĩa chống Pháp nhưng bị lộ.",
     "content": "Vua Duy Tân phối hợp với các sĩ phu Việt Nam Quang phục Hội (Thái Phiên, Trần Cao Vân) lập kế hoạch khởi nghĩa chống Pháp nhưng bị lộ.\n\nSự kiện 'Vụ mưu khởi nghĩa của vua Duy Tân' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Vụ mưu khởi nghĩa của vua Duy Tân' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Vụ mưu khởi nghĩa của vua Duy Tân",
       "Triều"
@@ -1644,7 +1644,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Binh lính Việt Nam trong quân đội Pháp do Trịnh Văn Cấn chỉ huy kết hợp với tù chính trị nổi dậy đánh chiếm tỉnh lỵ Thái Nguyên.",
     "content": "Binh lính Việt Nam trong quân đội Pháp do Trịnh Văn Cấn chỉ huy kết hợp với tù chính trị nổi dậy đánh chiếm tỉnh lỵ Thái Nguyên.\n\nSự kiện 'Khởi nghĩa Thái Nguyên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Thái Nguyên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Thái Nguyên",
       "Triều"
@@ -1666,7 +1666,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Pháp thực hiện chương trình khai thác thuộc địa quy mô lớn hơn sau Chiến tranh thế giới thứ nhất nhằm bù đắp thiệt hại chính quốc.",
     "content": "Pháp thực hiện chương trình khai thác thuộc địa quy mô lớn hơn sau Chiến tranh thế giới thứ nhất nhằm bù đắp thiệt hại chính quốc.\n\nSự kiện 'Khai thác thuộc địa lần thứ hai' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khai thác thuộc địa lần thứ hai' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khai thác thuộc địa lần thứ hai",
       "Triều"
@@ -1688,7 +1688,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phạm Hồng Thái mưu sát Toàn quyền Đông Dương Merlin tại Quảng Châu, khơi dậy tinh thần yêu nước của thanh niên Việt Nam.",
     "content": "Phạm Hồng Thái mưu sát Toàn quyền Đông Dương Merlin tại Quảng Châu, khơi dậy tinh thần yêu nước của thanh niên Việt Nam.\n\nSự kiện 'Tiếng bom Sa Diện của Phạm Hồng Thái' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Tiếng bom Sa Diện của Phạm Hồng Thái' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Tiếng bom Sa Diện của Phạm Hồng Thái",
       "Triều"
@@ -1710,7 +1710,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Ái Quốc sáng lập tổ chức cách mạng tiền thân tại Quảng Châu nhằm đào tạo cán bộ cốt cán cho phong trào giải phóng dân tộc.",
     "content": "Nguyễn Ái Quốc sáng lập tổ chức cách mạng tiền thân tại Quảng Châu nhằm đào tạo cán bộ cốt cán cho phong trào giải phóng dân tộc.\n\nSự kiện 'Thành lập Hội Việt Nam Cách mạng Thanh niên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Hội Việt Nam Cách mạng Thanh niên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Hội Việt Nam Cách mạng Thanh niên",
       "Triều"
@@ -1732,7 +1732,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc khởi nghĩa vũ trang do Việt Nam Quốc dân Đảng của Nguyễn Thái Học lãnh đạo nhằm lật đổ chính quyền thuộc địa Pháp nhưng thất bại.",
     "content": "Cuộc khởi nghĩa vũ trang do Việt Nam Quốc dân Đảng của Nguyễn Thái Học lãnh đạo nhằm lật đổ chính quyền thuộc địa Pháp nhưng thất bại.\n\nSự kiện 'Khởi nghĩa Yên Bái' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Yên Bái' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Yên Bái",
       "Triều"
@@ -1754,7 +1754,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Ái Quốc chủ trì hội nghị hợp nhất các tổ chức cộng sản tại Hương Cảng, mở ra bước ngoặt quyết định cho cách mạng Việt Nam.",
     "content": "Nguyễn Ái Quốc chủ trì hội nghị hợp nhất các tổ chức cộng sản tại Hương Cảng, mở ra bước ngoặt quyết định cho cách mạng Việt Nam.\n\nSự kiện 'Thành lập Đảng Cộng sản Việt Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Đảng Cộng sản Việt Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Đảng Cộng sản Việt Nam",
       "Triều"
@@ -1776,7 +1776,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Làn sóng đấu tranh cách mạng quyết liệt của công nông Nghệ An và Hà Tĩnh, thiết lập các chính quyền sơ khai kiểu Xô viết.",
     "content": "Làn sóng đấu tranh cách mạng quyết liệt của công nông Nghệ An và Hà Tĩnh, thiết lập các chính quyền sơ khai kiểu Xô viết.\n\nSự kiện 'Phong trào Xô viết Nghệ - Tĩnh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào Xô viết Nghệ - Tĩnh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phong trào Xô viết Nghệ",
       "Tĩnh",
@@ -1799,7 +1799,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phong trào đấu tranh công khai, hợp pháp đòi tự do, dân sinh, dân chủ, cơm áo, hòa bình của nhân dân dưới sự lãnh đạo của Đảng.",
     "content": "Phong trào đấu tranh công khai, hợp pháp đòi tự do, dân sinh, dân chủ, cơm áo, hòa bình của nhân dân dưới sự lãnh đạo của Đảng.\n\nSự kiện 'Cuộc vận động Dân chủ Đông Dương' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Cuộc vận động Dân chủ Đông Dương' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Cuộc vận động Dân chủ Đông Dương",
       "Triều"
@@ -1821,7 +1821,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc khởi nghĩa vũ trang của nhân dân huyện Bắc Sơn (Lạng Sơn) chống thực dân Pháp và phát xít Nhật, thành lập đội du kích Bắc Sơn.",
     "content": "Cuộc khởi nghĩa vũ trang của nhân dân huyện Bắc Sơn (Lạng Sơn) chống thực dân Pháp và phát xít Nhật, thành lập đội du kích Bắc Sơn.\n\nSự kiện 'Khởi nghĩa Bắc Sơn' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Bắc Sơn' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Bắc Sơn",
       "Triều"
@@ -1843,7 +1843,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc nổi dậy vũ trang quy mô lớn của nhân dân Nam Bộ chống thực dân Pháp, lần đầu tiên xuất hiện lá cờ đỏ sao vàng.",
     "content": "Cuộc nổi dậy vũ trang quy mô lớn của nhân dân Nam Bộ chống thực dân Pháp, lần đầu tiên xuất hiện lá cờ đỏ sao vàng.\n\nSự kiện 'Khởi nghĩa Nam Kỳ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khởi nghĩa Nam Kỳ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khởi nghĩa Nam Kỳ",
       "Triều"
@@ -1865,7 +1865,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nguyễn Ái Quốc triệu tập Hội nghị Trung ương Đảng lần thứ 8 tại Pác Bó, quyết định thành lập Việt Nam Độc lập Đồng minh Hội nhằm đoàn kết toàn dân cứu nước.",
     "content": "Nguyễn Ái Quốc triệu tập Hội nghị Trung ương Đảng lần thứ 8 tại Pác Bó, quyết định thành lập Việt Nam Độc lập Đồng minh Hội nhằm đoàn kết toàn dân cứu nước.\n\nSự kiện 'Thành lập Mặt trận Việt Minh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Mặt trận Việt Minh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Mặt trận Việt Minh",
       "Triều"
@@ -1887,7 +1887,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Tiền thân của Quân đội Nhân dân Việt Nam được thành lập tại Cao Bằng gồm 34 chiến sĩ, do Võ Nguyên Giáp chỉ huy.",
     "content": "Tiền thân của Quân đội Nhân dân Việt Nam được thành lập tại Cao Bằng gồm 34 chiến sĩ, do Võ Nguyên Giáp chỉ huy.\n\nSự kiện 'Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân",
       "Triều"
@@ -1909,7 +1909,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Chính sách vơ vét thóc gạo của phát xít Nhật và thực dân Pháp gây ra thảm họa nạn đói nghiêm trọng khiến hơn 2 triệu đồng bào miền Bắc tử vong.",
     "content": "Chính sách vơ vét thóc gạo của phát xít Nhật và thực dân Pháp gây ra thảm họa nạn đói nghiêm trọng khiến hơn 2 triệu đồng bào miền Bắc tử vong.\n\nSự kiện 'Nạn đói Ất Dậu' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945). Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nạn đói Ất Dậu' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Triều Nguyễn & Kháng Pháp (1802 - 1945).",
-    "thumbnail": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nạn đói Ất Dậu",
       "Triều"
@@ -1931,7 +1931,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phát xít Nhật độc chiếm Đông Dương, lật đổ chính quyền thực dân Pháp. Đảng Cộng sản ra chỉ thị 'Nhật - Pháp bắn nhau và hành động của chúng ta'.",
     "content": "Phát xít Nhật độc chiếm Đông Dương, lật đổ chính quyền thực dân Pháp. Đảng Cộng sản ra chỉ thị 'Nhật - Pháp bắn nhau và hành động của chúng ta'.\n\nSự kiện 'Nhật đảo chính Pháp ở Đông Dương' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nhật đảo chính Pháp ở Đông Dương' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nhật đảo chính Pháp ở Đông Dương",
       "Thời"
@@ -1952,7 +1952,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Nhân dân cả nước nổi dậy giành chính quyền từ tay phát xít Nhật, lật đổ hoàn toàn ách thống nhất thực dân và chế độ phong kiến lỗi thời.",
     "content": "Nhân dân cả nước nổi dậy giành chính quyền từ tay phát xít Nhật, lật đổ hoàn toàn ách thống nhất thực dân và chế độ phong kiến lỗi thời.\n\nSự kiện 'Cách mạng Tháng Tám thành công' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Cách mạng Tháng Tám thành công' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1ch%20m%E1%BA%A1ng%20th%C3%A1ng%208%20b.jpg?width=800",
     "tags": [
       "Cách mạng Tháng Tám thành công",
       "Thời"
@@ -1973,7 +1973,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
     "content": "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hòa.\n\nSự kiện 'Tuyên ngôn Độc lập' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Tuyên ngôn Độc lập' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Dinh%20Square%20September%202nd%2C%201945.jpg?width=800",
     "tags": [
       "Tuyên ngôn Độc lập",
       "Thời"
@@ -1994,7 +1994,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Công dân Việt Nam từ 18 tuổi trở lên trên cả nước lần đầu tiên thực hiện quyền bầu cử, bầu ra Quốc hội khóa I của nước Việt Nam độc lập.",
     "content": "Công dân Việt Nam từ 18 tuổi trở lên trên cả nước lần đầu tiên thực hiện quyền bầu cử, bầu ra Quốc hội khóa I của nước Việt Nam độc lập.\n\nSự kiện 'Cuộc Tổng tuyển cử đầu tiên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Cuộc Tổng tuyển cử đầu tiên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Cuộc Tổng tuyển cử đầu tiên",
       "Thời"
@@ -2015,7 +2015,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Chính phủ Việt Nam ký kết với đại diện Pháp hiệp định ngày 6/3 nhằm tạo điều kiện hòa hoãn chiến lược, đẩy quân Tưởng Giới Thạch về nước.",
     "content": "Chính phủ Việt Nam ký kết với đại diện Pháp hiệp định ngày 6/3 nhằm tạo điều kiện hòa hoãn chiến lược, đẩy quân Tưởng Giới Thạch về nước.\n\nSự kiện 'Ký kết Hiệp định Sơ bộ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ký kết Hiệp định Sơ bộ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ký kết Hiệp định Sơ bộ",
       "Thời"
@@ -2036,7 +2036,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đêm 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi Toàn quốc kháng chiến, mở đầu cuộc chiến chống thực dân Pháp trường kỳ gian khổ.",
     "content": "Đêm 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi Toàn quốc kháng chiến, mở đầu cuộc chiến chống thực dân Pháp trường kỳ gian khổ.\n\nSự kiện 'Toàn quốc kháng chiến chống Pháp' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Toàn quốc kháng chiến chống Pháp' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Toàn quốc kháng chiến chống Pháp",
       "Thời"
@@ -2057,7 +2057,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân dân ta bẻ gãy cuộc tiến công quy mô lớn của Pháp lên căn cứ địa Việt Bắc, bảo vệ an toàn cơ quan đầu não kháng chiến.",
     "content": "Quân dân ta bẻ gãy cuộc tiến công quy mô lớn của Pháp lên căn cứ địa Việt Bắc, bảo vệ an toàn cơ quan đầu não kháng chiến.\n\nSự kiện 'Chiến dịch Việt Bắc Thu - Đông' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Việt Bắc Thu - Đông' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Việt Bắc Thu",
       "Đông",
@@ -2079,7 +2079,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Ta chủ động tiến công tiêu diệt tuyến phòng thủ vững chắc của Pháp ở biên giới Việt - Trung, khai thông đường liên lạc với quốc tế.",
     "content": "Ta chủ động tiến công tiêu diệt tuyến phòng thủ vững chắc của Pháp ở biên giới Việt - Trung, khai thông đường liên lạc với quốc tế.\n\nSự kiện 'Chiến dịch Biên giới Thu - Đông' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Biên giới Thu - Đông' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Biên giới Thu",
       "Đông",
@@ -2101,7 +2101,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đảng Cộng sản Đông Dương đổi tên thành Đảng Lao động Việt Nam, đưa Đảng ra hoạt động công khai nhằm lãnh đạo kháng chiến chống Pháp.",
     "content": "Đảng Cộng sản Đông Dương đổi tên thành Đảng Lao động Việt Nam, đưa Đảng ra hoạt động công khai nhằm lãnh đạo kháng chiến chống Pháp.\n\nSự kiện 'Đại hội Đảng toàn quốc lần thứ II' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đại hội Đảng toàn quốc lần thứ II' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đại hội Đảng toàn quốc lần thứ II",
       "Thời"
@@ -2122,7 +2122,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân dân ta tiến công tập kích quân Pháp giải phóng thị xã Hòa Bình, đập tan phòng tuyến cắt ngang sông Đà của De Lattre de Tassigny.",
     "content": "Quân dân ta tiến công tập kích quân Pháp giải phóng thị xã Hòa Bình, đập tan phòng tuyến cắt ngang sông Đà của De Lattre de Tassigny.\n\nSự kiện 'Chiến dịch Hòa Bình' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Hòa Bình' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Hòa Bình",
       "Thời"
@@ -2143,7 +2143,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân đội ta tiến công quân Pháp tại khu vực Tây Bắc, giải phóng phần lớn diện tích Sơn La, Lai Châu và Yên Bái.",
     "content": "Quân đội ta tiến công quân Pháp tại khu vực Tây Bắc, giải phóng phần lớn diện tích Sơn La, Lai Châu và Yên Bái.\n\nSự kiện 'Chiến dịch Tây Bắc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Tây Bắc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Tây Bắc",
       "Thời"
@@ -2164,7 +2164,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Bộ đội tình nguyện Việt Nam phối hợp với quân giải phóng Pathet Lào mở chiến dịch tiến công mở rộng vùng giải phóng Sầm Nưa.",
     "content": "Bộ đội tình nguyện Việt Nam phối hợp với quân giải phóng Pathet Lào mở chiến dịch tiến công mở rộng vùng giải phóng Sầm Nưa.\n\nSự kiện 'Chiến dịch Thượng Lào' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Thượng Lào' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Thượng Lào",
       "Thời"
@@ -2185,7 +2185,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Sau 56 ngày đêm chiến đấu kiên cường 'khoét núi, ngủ hầm', quân ta đập tan tập đoàn cứ điểm mạnh nhất Đông Dương của Pháp, xoay chuyển cục diện thế giới.",
     "content": "Sau 56 ngày đêm chiến đấu kiên cường 'khoét núi, ngủ hầm', quân ta đập tan tập đoàn cứ điểm mạnh nhất Đông Dương của Pháp, xoay chuyển cục diện thế giới.\n\nSự kiện 'Chiến dịch Điện Biên Phủ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Điện Biên Phủ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Victory%20in%20Battle%20of%20Dien%20Bien%20Phu.jpg?width=800",
     "tags": [
       "Chiến dịch Điện Biên Phủ",
       "Thời"
@@ -2206,7 +2206,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Hiệp định quốc tế công nhận độc lập, chủ quyền, thống nhất lãnh thổ Việt Nam; tạm thời lấy vĩ tuyến 17 làm giới tuyến quân sự.",
     "content": "Hiệp định quốc tế công nhận độc lập, chủ quyền, thống nhất lãnh thổ Việt Nam; tạm thời lấy vĩ tuyến 17 làm giới tuyến quân sự.\n\nSự kiện 'Hiệp định Genève về Đông Dương' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Hiệp định Genève về Đông Dương' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Hiệp định Genève về Đông Dương",
       "Thời"
@@ -2227,7 +2227,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Các phong trào thi đua sản xuất công nghiệp, nông nghiệp sôi nổi ở miền Bắc nhằm xây dựng CNXH làm hậu phương vững chắc cho miền Nam.",
     "content": "Các phong trào thi đua sản xuất công nghiệp, nông nghiệp sôi nổi ở miền Bắc nhằm xây dựng CNXH làm hậu phương vững chắc cho miền Nam.\n\nSự kiện 'Ba nhất và Đại phong' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ba nhất và Đại phong' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ba nhất và Đại phong",
       "Thời"
@@ -2248,7 +2248,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đoàn 559 được thành lập để mở đường chiến lược dọc dãy Trường Sơn, vận chuyển vũ khí, lương thực và quân lực từ Bắc chi viện cho miền Nam.",
     "content": "Đoàn 559 được thành lập để mở đường chiến lược dọc dãy Trường Sơn, vận chuyển vũ khí, lương thực và quân lực từ Bắc chi viện cho miền Nam.\n\nSự kiện 'Bắt đầu xây dựng Tuyến đường Trường Sơn' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Bắt đầu xây dựng Tuyến đường Trường Sơn' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Bắt đầu xây dựng Tuyến đường Trường Sơn",
       "Thời"
@@ -2269,7 +2269,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phong trào nổi dậy đồng loạt của đồng bào miền Nam bắt đầu từ Bến Tre, phá vỡ từng mảng lớn hệ thống chính quyền kìm kẹp ở nông thôn.",
     "content": "Phong trào nổi dậy đồng loạt của đồng bào miền Nam bắt đầu từ Bến Tre, phá vỡ từng mảng lớn hệ thống chính quyền kìm kẹp ở nông thôn.\n\nSự kiện 'Phong trào Đồng khởi' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào Đồng khởi' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phong trào Đồng khởi",
       "Thời"
@@ -2290,7 +2290,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mặt trận được thành lập để đoàn kết các lực lượng yêu nước ở miền Nam, lãnh đạo nhân dân đấu tranh chống Mỹ cứu nước.",
     "content": "Mặt trận được thành lập để đoàn kết các lực lượng yêu nước ở miền Nam, lãnh đạo nhân dân đấu tranh chống Mỹ cứu nước.\n\nSự kiện 'Thành lập Mặt trận Dân tộc Giải phóng miền Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Mặt trận Dân tộc Giải phóng miền Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Mặt trận Dân tộc Giải phóng miền Nam",
       "Thời"
@@ -2311,7 +2311,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đại hội đề ra hai nhiệm vụ chiến lược đồng thời: Xây dựng CNXH ở miền Bắc và đấu tranh giải phóng dân tộc ở miền Nam.",
     "content": "Đại hội đề ra hai nhiệm vụ chiến lược đồng thời: Xây dựng CNXH ở miền Bắc và đấu tranh giải phóng dân tộc ở miền Nam.\n\nSự kiện 'Đại hội Đảng toàn quốc lần thứ III' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đại hội Đảng toàn quốc lần thứ III' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đại hội Đảng toàn quốc lần thứ III",
       "Thời"
@@ -2332,7 +2332,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mỹ áp dụng chiến lược sử dụng quân đội Sài Gòn làm chủ lực phối hợp cố vấn, trực thăng vận, thiết xa vận nhằm bình định miền Nam.",
     "content": "Mỹ áp dụng chiến lược sử dụng quân đội Sài Gòn làm chủ lực phối hợp cố vấn, trực thăng vận, thiết xa vận nhằm bình định miền Nam.\n\nSự kiện 'Chiến tranh đặc biệt của Mỹ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến tranh đặc biệt của Mỹ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến tranh đặc biệt của Mỹ",
       "Thời"
@@ -2353,7 +2353,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đoàn 759 được thành lập để bí mật dùng tàu không số vận chuyển vũ khí chi viện theo đường biển cho chiến trường Nam Bộ.",
     "content": "Đoàn 759 được thành lập để bí mật dùng tàu không số vận chuyển vũ khí chi viện theo đường biển cho chiến trường Nam Bộ.\n\nSự kiện 'Mở tuyến đường Hồ Chí Minh trên biển' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Mở tuyến đường Hồ Chí Minh trên biển' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Mở tuyến đường Hồ Chí Minh trên biển",
       "Thời"
@@ -2374,7 +2374,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân dân Mỹ Tho đánh bại cuộc càn quét quy mô lớn của quân đội Sài Gòn có cố vấn Mỹ chỉ huy, mở ra cao trào diệt địch lập công.",
     "content": "Quân dân Mỹ Tho đánh bại cuộc càn quét quy mô lớn của quân đội Sài Gòn có cố vấn Mỹ chỉ huy, mở ra cao trào diệt địch lập công.\n\nSự kiện 'Chiến thắng Ấp Bắc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Ấp Bắc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Ấp Bắc",
       "Thời"
@@ -2395,7 +2395,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân giải phóng miền Nam chủ động tiến công tiêu diệt nhiều tiểu đoàn chủ lực của quân đội Sài Gòn, làm phá sản chiến lược Chiến tranh đặc biệt.",
     "content": "Quân giải phóng miền Nam chủ động tiến công tiêu diệt nhiều tiểu đoàn chủ lực của quân đội Sài Gòn, làm phá sản chiến lược Chiến tranh đặc biệt.\n\nSự kiện 'Chiến thắng Bình Giã' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Bình Giã' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Bình Giã",
       "Thời"
@@ -2416,7 +2416,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mỹ dàn dựng sự kiện quân sự để lấy cớ mở rộng chiến tranh bằng không quân và hải quân phá hoại kinh tế, giao thông của miền Bắc.",
     "content": "Mỹ dàn dựng sự kiện quân sự để lấy cớ mở rộng chiến tranh bằng không quân và hải quân phá hoại kinh tế, giao thông của miền Bắc.\n\nSự kiện 'Sự kiện Vịnh Bắc Bộ và Mỹ phá hoại miền Bắc lần 1' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Sự kiện Vịnh Bắc Bộ và Mỹ phá hoại miền Bắc lần 1' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Sự kiện Vịnh Bắc Bộ và Mỹ phá hoại miền Bắc lần 1",
       "Thời"
@@ -2437,7 +2437,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Phong trào thi đua cách mạng rộng lớn của thanh niên, phụ nữ cả nước hăng hái chiến đấu, lao động sản xuất phục vụ kháng chiến.",
     "content": "Phong trào thi đua cách mạng rộng lớn của thanh niên, phụ nữ cả nước hăng hái chiến đấu, lao động sản xuất phục vụ kháng chiến.\n\nSự kiện 'Phong trào Ba Sẵn sàng và Ba Đảm đang' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phong trào Ba Sẵn sàng và Ba Đảm đang' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phong trào Ba Sẵn sàng và Ba Đảm đang",
       "Thời"
@@ -2458,7 +2458,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mỹ trực tiếp đổ quân viễn chinh Mỹ và đồng minh vào miền Nam, tiến hành các chiến dịch 'tìm và diệt' quy mô cực lớn.",
     "content": "Mỹ trực tiếp đổ quân viễn chinh Mỹ và đồng minh vào miền Nam, tiến hành các chiến dịch 'tìm và diệt' quy mô cực lớn.\n\nSự kiện 'Chiến tranh cục bộ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến tranh cục bộ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến tranh cục bộ",
       "Thời"
@@ -2479,7 +2479,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Trận đầu đầu tiên quân giải phóng miền Nam đối đầu trực diện và đánh bại quân viễn chinh Mỹ tại Quảng Ngãi, khẳng định khả năng thắng Mỹ.",
     "content": "Trận đầu đầu tiên quân giải phóng miền Nam đối đầu trực diện và đánh bại quân viễn chinh Mỹ tại Quảng Ngãi, khẳng định khả năng thắng Mỹ.\n\nSự kiện 'Chiến thắng Vạn Tường' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Vạn Tường' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Vạn Tường",
       "Thời"
@@ -2500,7 +2500,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân giải phóng Tây Nguyên chủ động dụ địch vào trận địa bố trí sẵn, gây tổn thất nặng nề cho các đơn vị sừng sỏ của Mỹ.",
     "content": "Quân giải phóng Tây Nguyên chủ động dụ địch vào trận địa bố trí sẵn, gây tổn thất nặng nề cho các đơn vị sừng sỏ của Mỹ.\n\nSự kiện 'Chiến dịch phản công Sa Thầy' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch phản công Sa Thầy' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch phản công Sa Thầy",
       "Thời"
@@ -2521,7 +2521,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân dân căn cứ Bắc Tây Ninh đánh bại cuộc càn quét lớn nhất của Mỹ vào cơ quan đầu não kháng chiến miền Nam.",
     "content": "Quân dân căn cứ Bắc Tây Ninh đánh bại cuộc càn quét lớn nhất của Mỹ vào cơ quan đầu não kháng chiến miền Nam.\n\nSự kiện 'Bẻ gãy trận càn Junction City' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Bẻ gãy trận càn Junction City' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Bẻ gãy trận càn Junction City",
       "Thời"
@@ -2542,7 +2542,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mặt trận Đường 9 Bắc Quảng Trị bao vây tiến công nghi binh, giam chân một lực lượng lớn quân viễn chinh Mỹ tạo đà cho Tết Mậu Thân.",
     "content": "Mặt trận Đường 9 Bắc Quảng Trị bao vây tiến công nghi binh, giam chân một lực lượng lớn quân viễn chinh Mỹ tạo đà cho Tết Mậu Thân.\n\nSự kiện 'Chiến dịch Khe Sanh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Khe Sanh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Khe Sanh",
       "Thời"
@@ -2563,7 +2563,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân giải phóng bất ngờ tiến công đồng loạt vào các cơ quan đầu não tại hơn 100 đô thị miền Nam, làm phá sản chiến lược Chiến tranh cục bộ.",
     "content": "Quân giải phóng bất ngờ tiến công đồng loạt vào các cơ quan đầu não tại hơn 100 đô thị miền Nam, làm phá sản chiến lược Chiến tranh cục bộ.\n\nSự kiện 'Tổng tiến công Tết Mậu Thân' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Tổng tiến công Tết Mậu Thân' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tet1968.jpg?width=800",
     "tags": [
       "Tổng tiến công Tết Mậu Thân",
       "Thời"
@@ -2584,7 +2584,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Chính phủ đại diện hợp pháp cho nhân dân miền Nam được thành lập nhằm đẩy mạnh cuộc đấu tranh trên cả ba mặt trận chính trị, quân sự, ngoại giao.",
     "content": "Chính phủ đại diện hợp pháp cho nhân dân miền Nam được thành lập nhằm đẩy mạnh cuộc đấu tranh trên cả ba mặt trận chính trị, quân sự, ngoại giao.\n\nSự kiện 'Thành lập Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thành lập Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thành lập Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam",
       "Thời"
@@ -2605,7 +2605,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Mỹ rút dần quân Mỹ, tăng cường trang bị quân đội Sài Gòn nhằm thực hiện âm mưu kéo dài chiến tranh và phá hoại miền Bắc lần 2.",
     "content": "Mỹ rút dần quân Mỹ, tăng cường trang bị quân đội Sài Gòn nhằm thực hiện âm mưu kéo dài chiến tranh và phá hoại miền Bắc lần 2.\n\nSự kiện 'Chiến tranh Việt Nam hóa' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến tranh Việt Nam hóa' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến tranh Việt Nam hóa",
       "Thời"
@@ -2626,7 +2626,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân dân Việt Nam phối hợp quân dân Lào đập tan hành quân Lam Sơn 719 của Mỹ và quân đội Sài Gòn, bảo vệ vững chắc hành lang chiến lược.",
     "content": "Quân dân Việt Nam phối hợp quân dân Lào đập tan hành quân Lam Sơn 719 của Mỹ và quân đội Sài Gòn, bảo vệ vững chắc hành lang chiến lược.\n\nSự kiện 'Chiến thắng Đường 9 - Nam Lào' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Đường 9 - Nam Lào' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Đường 9",
       "Nam Lào",
@@ -2648,7 +2648,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân ta mở các chiến dịch tiến công quy mô lớn vào Quảng Trị, Tây Nguyên, Đông Nam Bộ, chọc thủng ba phòng tuyến mạnh nhất của địch.",
     "content": "Quân ta mở các chiến dịch tiến công quy mô lớn vào Quảng Trị, Tây Nguyên, Đông Nam Bộ, chọc thủng ba phòng tuyến mạnh nhất của địch.\n\nSự kiện 'Cuộc Tổng tiến công chiến lược năm 1972' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Cuộc Tổng tiến công chiến lược năm 1972' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Cuộc Tổng tiến công chiến lược năm 1972",
       "Thời"
@@ -2669,7 +2669,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc chiến đấu kiên cường, ác liệt vượt qua bom đạn bảo vệ từng tấc đất Thành cổ của các chiến sĩ giải phóng quân.",
     "content": "Cuộc chiến đấu kiên cường, ác liệt vượt qua bom đạn bảo vệ từng tấc đất Thành cổ của các chiến sĩ giải phóng quân.\n\nSự kiện 'Chiến thắng 81 ngày đêm bảo vệ Thành cổ Quảng Trị' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng 81 ngày đêm bảo vệ Thành cổ Quảng Trị' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng 81 ngày đêm bảo vệ Thành cổ Quảng Trị",
       "Thời"
@@ -2690,7 +2690,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc đối đầu lịch sử 12 ngày đêm, quân dân miền Bắc bắn hạ hàng loạt siêu pháo đài bay B-52, đập tan cuộc tập kích không kích lớn nhất của Mỹ.",
     "content": "Cuộc đối đầu lịch sử 12 ngày đêm, quân dân miền Bắc bắn hạ hàng loạt siêu pháo đài bay B-52, đập tan cuộc tập kích không kích lớn nhất của Mỹ.\n\nSự kiện 'Chiến dịch Điện Biên Phủ trên không' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Điện Biên Phủ trên không' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/B-52D%20dropping%20bombs%20over%20Vietnam.jpg?width=800",
     "tags": [
       "Chiến dịch Điện Biên Phủ trên không",
       "Thời"
@@ -2711,7 +2711,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Hiệp định ký kết buộc Mỹ phải rút toàn bộ quân đội về nước, cam kết tôn trọng độc lập, chủ quyền vững chắc của Việt Nam.",
     "content": "Hiệp định ký kết buộc Mỹ phải rút toàn bộ quân đội về nước, cam kết tôn trọng độc lập, chủ quyền vững chắc của Việt Nam.\n\nSự kiện 'Hiệp định Paris về Việt Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Hiệp định Paris về Việt Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Hiệp định Paris về Việt Nam",
       "Thời"
@@ -2732,7 +2732,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Trận đánh chọc thủng 'cánh cửa thép' bảo vệ Đà Nẵng của quân đội Sài Gòn, chứng minh quân chủ lực ta có thể đánh bại các đơn vị tinh nhuệ nhất của địch.",
     "content": "Trận đánh chọc thủng 'cánh cửa thép' bảo vệ Đà Nẵng của quân đội Sài Gòn, chứng minh quân chủ lực ta có thể đánh bại các đơn vị tinh nhuệ nhất của địch.\n\nSự kiện 'Chiến thắng Thượng Đức' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến thắng Thượng Đức' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến thắng Thượng Đức",
       "Thời"
@@ -2753,7 +2753,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đòn trinh sát chiến lược giải phóng hoàn toàn tỉnh Phước Long, khẳng định sự suy yếu rõ rệt của đối phương và khả năng thắng lớn của ta.",
     "content": "Đòn trinh sát chiến lược giải phóng hoàn toàn tỉnh Phước Long, khẳng định sự suy yếu rõ rệt của đối phương và khả năng thắng lớn của ta.\n\nSự kiện 'Chiến dịch Đường 14 - Phước Long' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Đường 14 - Phước Long' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Đường 14",
       "Phước Long",
@@ -2775,7 +2775,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đòn tiến công chiến lược mở màn Tổng tiến công năm 1975, giải phóng Buôn Ma Thuột dẫn tới sự sụp đổ dây chuyền phòng thủ của địch.",
     "content": "Đòn tiến công chiến lược mở màn Tổng tiến công năm 1975, giải phóng Buôn Ma Thuột dẫn tới sự sụp đổ dây chuyền phòng thủ của địch.\n\nSự kiện 'Chiến dịch Tây Nguyên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Tây Nguyên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Tây Nguyên",
       "Thời"
@@ -2796,7 +2796,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Tiến công thần tốc giải phóng hoàn toàn các tỉnh duyên hải miền Trung, làm suy sụp tinh thần và chia cắt lực lượng quân đội Sài Gòn.",
     "content": "Tiến công thần tốc giải phóng hoàn toàn các tỉnh duyên hải miền Trung, làm suy sụp tinh thần và chia cắt lực lượng quân đội Sài Gòn.\n\nSự kiện 'Chiến dịch Huế - Đà Nẵng' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Huế - Đà Nẵng' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến dịch Huế",
       "Đà Nẵng",
@@ -2818,7 +2818,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân chủng Hải quân phối hợp với các lực lượng tiến công giải phóng các đảo do quân đội Sài Gòn đóng giữ tại Trường Sa.",
     "content": "Quân chủng Hải quân phối hợp với các lực lượng tiến công giải phóng các đảo do quân đội Sài Gòn đóng giữ tại Trường Sa.\n\nSự kiện 'Giải phóng các đảo thuộc quần đảo Trường Sa' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Giải phóng các đảo thuộc quần đảo Trường Sa' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Giải phóng các đảo thuộc quần đảo Trường Sa",
       "Thời"
@@ -2839,7 +2839,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Chiến dịch tiến công giải phóng Sài Gòn - Gia Định. Đúng 11h30 ngày 30/4/1975, cờ cách mạng tung bay trên Dinh Độc Lập, giải phóng hoàn toàn miền Nam.",
     "content": "Chiến dịch tiến công giải phóng Sài Gòn - Gia Định. Đúng 11h30 ngày 30/4/1975, cờ cách mạng tung bay trên Dinh Độc Lập, giải phóng hoàn toàn miền Nam.\n\nSự kiện 'Chiến dịch Hồ Chí Minh' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến dịch Hồ Chí Minh' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1569974498991-d3c12a504f95?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/T-54%20Tank%20No.%20843%20Used%20in%201975%20Victory%20in%20Saigon%20(9735469700).jpg?width=800",
     "tags": [
       "Chiến dịch Hồ Chí Minh",
       "Thời"
@@ -2860,7 +2860,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Kỳ họp thứ nhất Quốc hội khóa VI quyết định đặt tên nước là Cộng hòa Xã hội Chủ nghĩa Việt Nam, thủ đô là Hà Nội, đổi tên Sài Gòn thành TP. Hồ Chí Minh.",
     "content": "Kỳ họp thứ nhất Quốc hội khóa VI quyết định đặt tên nước là Cộng hòa Xã hội Chủ nghĩa Việt Nam, thủ đô là Hà Nội, đổi tên Sài Gòn thành TP. Hồ Chí Minh.\n\nSự kiện 'Thống nhất đất nước về mặt Nhà nước' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Thống nhất đất nước về mặt Nhà nước' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Thống nhất đất nước về mặt Nhà nước",
       "Thời"
@@ -2881,7 +2881,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam chính thức trở thành thành viên thứ 149 của Tổ chức Liên Hợp Quốc, mở rộng vị thế ngoại giao đa phương.",
     "content": "Việt Nam chính thức trở thành thành viên thứ 149 của Tổ chức Liên Hợp Quốc, mở rộng vị thế ngoại giao đa phương.\n\nSự kiện 'Việt Nam gia nhập Liên Hợp Quốc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Việt Nam gia nhập Liên Hợp Quốc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Việt Nam gia nhập Liên Hợp Quốc",
       "Thời"
@@ -2902,7 +2902,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quân đội Việt Nam phản công đánh bại sự xâm lược của tập đoàn Khmer Đỏ, bảo vệ biên cương và cứu nhân dân Campuchia thoát nạn diệt chủng.",
     "content": "Quân đội Việt Nam phản công đánh bại sự xâm lược của tập đoàn Khmer Đỏ, bảo vệ biên cương và cứu nhân dân Campuchia thoát nạn diệt chủng.\n\nSự kiện 'Chiến tranh biên giới Tây Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến tranh biên giới Tây Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến tranh biên giới Tây Nam",
       "Thời"
@@ -2923,7 +2923,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc chiến đấu tự vệ kiên cường của quân dân các tỉnh biên giới phía Bắc đánh trả cuộc tấn công quy mô lớn bất ngờ từ phía Trung Quốc.",
     "content": "Cuộc chiến đấu tự vệ kiên cường của quân dân các tỉnh biên giới phía Bắc đánh trả cuộc tấn công quy mô lớn bất ngờ từ phía Trung Quốc.\n\nSự kiện 'Chiến tranh biên giới phía Bắc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chiến tranh biên giới phía Bắc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chiến tranh biên giới phía Bắc",
       "Thời"
@@ -2944,7 +2944,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Anh hùng Phạm Tuân trở thành người Việt Nam và người châu Á đầu tiên bay vào vũ trụ cùng nhà du hành Liên Xô Viktor Gorbatko.",
     "content": "Anh hùng Phạm Tuân trở thành người Việt Nam và người châu Á đầu tiên bay vào vũ trụ cùng nhà du hành Liên Xô Viktor Gorbatko.\n\nSự kiện 'Chuyến bay vũ trụ quốc tế Việt - Xô' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Chuyến bay vũ trụ quốc tế Việt - Xô' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Chuyến bay vũ trụ quốc tế Việt",
       "Thời"
@@ -2965,7 +2965,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Cuộc chiến đấu phòng ngự ác liệt, bảo vệ từng điểm cao biên giới Vị Xuyên (Hà Tuyên) trước các đợt tiến công lấn chiếm kéo dài.",
     "content": "Cuộc chiến đấu phòng ngự ác liệt, bảo vệ từng điểm cao biên giới Vị Xuyên (Hà Tuyên) trước các đợt tiến công lấn chiếm kéo dài.\n\nSự kiện 'Trận Vị Xuyên' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Trận Vị Xuyên' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Trận Vị Xuyên",
       "Thời"
@@ -2986,7 +2986,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đảng Cộng sản Việt Nam đề ra đường lối đổi mới toàn diện, xóa bỏ bao cấp, phát triển kinh tế hàng hóa nhiều thành phần định hướng XHCN.",
     "content": "Đảng Cộng sản Việt Nam đề ra đường lối đổi mới toàn diện, xóa bỏ bao cấp, phát triển kinh tế hàng hóa nhiều thành phần định hướng XHCN.\n\nSự kiện 'Đại hội VI và Đường lối Đổi mới' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đại hội VI và Đường lối Đổi mới' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%90%E1%BA%A1i%20h%E1%BB%99i%20%C4%90%E1%BA%A3ng%20l%E1%BA%A7n%20th%E1%BB%A9%20VI.jpg?width=800",
     "tags": [
       "Đại hội VI và Đường lối Đổi mới",
       "Thời"
@@ -3007,7 +3007,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Các chiến sĩ hải quân Việt Nam dũng cảm chiến đấu bảo vệ chủ quyền tại bãi đá Gạc Ma thuộc quần đảo Trường Sa trước cuộc tấn công vũ trang từ bên ngoài.",
     "content": "Các chiến sĩ hải quân Việt Nam dũng cảm chiến đấu bảo vệ chủ quyền tại bãi đá Gạc Ma thuộc quần đảo Trường Sa trước cuộc tấn công vũ trang từ bên ngoài.\n\nSự kiện 'Sự kiện Gạc Ma' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Sự kiện Gạc Ma' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Sự kiện Gạc Ma",
       "Thời"
@@ -3028,7 +3028,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Lãnh đạo cấp cao hai nước gặp gỡ tại Thành Đô, chính thức bình thường hóa quan hệ ngoại giao sau nhiều năm căng thẳng biên giới.",
     "content": "Lãnh đạo cấp cao hai nước gặp gỡ tại Thành Đô, chính thức bình thường hóa quan hệ ngoại giao sau nhiều năm căng thẳng biên giới.\n\nSự kiện 'Bình thường hóa quan hệ Việt - Trung' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Bình thường hóa quan hệ Việt - Trung' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Bình thường hóa quan hệ Việt",
       "Trung",
@@ -3050,7 +3050,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam và Mỹ chính thức tuyên bỏ bình thường hóa quan hệ ngoại giao, dỡ bỏ hoàn toàn cấm vận, mở ra chương mới hội nhập sâu rộng.",
     "content": "Việt Nam và Mỹ chính thức tuyên bỏ bình thường hóa quan hệ ngoại giao, dỡ bỏ hoàn toàn cấm vận, mở ra chương mới hội nhập sâu rộng.\n\nSự kiện 'Bình thường hóa quan hệ với Mỹ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Bình thường hóa quan hệ với Mỹ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Bình thường hóa quan hệ với Mỹ",
       "Thời"
@@ -3071,7 +3071,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam chính thức trở thành thành viên thứ 7 của Hiệp hội các quốc gia Đông Nam Á, hội nhập sâu sắc vào khu vực.",
     "content": "Việt Nam chính thức trở thành thành viên thứ 7 của Hiệp hội các quốc gia Đông Nam Á, hội nhập sâu sắc vào khu vực.\n\nSự kiện 'Gia nhập ASEAN' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Gia nhập ASEAN' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Gia nhập ASEAN",
       "Thời"
@@ -3092,7 +3092,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Giai đoạn 2000–2020, Việt Nam đạt tốc độ tăng trưởng cao, cải thiện đời sống người dân, trở thành nền kinh tế đang phát triển năng động.",
     "content": "Giai đoạn 2000–2020, Việt Nam đạt tốc độ tăng trưởng cao, cải thiện đời sống người dân, trở thành nền kinh tế đang phát triển năng động.\n\nSự kiện 'Phát triển kinh tế mạnh mẽ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phát triển kinh tế mạnh mẽ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phát triển kinh tế mạnh mẽ",
       "Thời"
@@ -3113,7 +3113,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới, đánh dấu bước tiến lớn trong hội nhập kinh tế toàn cầu.",
     "content": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới, đánh dấu bước tiến lớn trong hội nhập kinh tế toàn cầu.\n\nSự kiện 'Gia nhập WTO' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Gia nhập WTO' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Gia nhập WTO",
       "Thời"
@@ -3134,7 +3134,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Xí nghiệp liên doanh Vietsovpetro chính thức khai thác tấn dầu thương mại đầu tiên từ thềm lục địa, tạo bước đột phá cho ngành dầu khí quốc gia.",
     "content": "Xí nghiệp liên doanh Vietsovpetro chính thức khai thác tấn dầu thương mại đầu tiên từ thềm lục địa, tạo bước đột phá cho ngành dầu khí quốc gia.\n\nSự kiện 'Khai thác dòng dầu đầu tiên tại mỏ Bạch Hổ' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Khai thác dòng dầu đầu tiên tại mỏ Bạch Hổ' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Khai thác dòng dầu đầu tiên tại mỏ Bạch Hổ",
       "Thời"
@@ -3155,7 +3155,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Sự kiện thể thao đa môn lớn nhất khu vực lần đầu tiên được đăng cai thành công tại Việt Nam, khẳng định khả năng tổ chức các sự kiện quốc tế.",
     "content": "Sự kiện thể thao đa môn lớn nhất khu vực lần đầu tiên được đăng cai thành công tại Việt Nam, khẳng định khả năng tổ chức các sự kiện quốc tế.\n\nSự kiện 'Đại hội Thể thao Đông Nam Á (SEA Games 22) lần đầu tổ chức tại Việt Nam' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đại hội Thể thao Đông Nam Á (SEA Games 22) lần đầu tổ chức tại Việt Nam' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đại hội Thể thao Đông Nam Á",
       "SEA Games 22",
@@ -3178,7 +3178,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam phóng thành công vệ tinh viễn thông đầu tiên lên quỹ đạo địa tĩnh, khẳng định chủ quyền không gian và phát triển hạ tầng công nghệ thông tin.",
     "content": "Việt Nam phóng thành công vệ tinh viễn thông đầu tiên lên quỹ đạo địa tĩnh, khẳng định chủ quyền không gian và phát triển hạ tầng công nghệ thông tin.\n\nSự kiện 'Phóng vệ tinh viễn thông đầu tiên VINASAT-1' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Phóng vệ tinh viễn thông đầu tiên VINASAT-1' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Phóng vệ tinh viễn thông đầu tiên VINASAT",
       "Thời"
@@ -3199,7 +3199,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Đại hội thông qua Chiến lược phát triển kinh tế - xã hội 2011-2020, tập trung vào ba đột phá chiến lược: thể chế, nguồn nhân lực và hạ tầng.",
     "content": "Đại hội thông qua Chiến lược phát triển kinh tế - xã hội 2011-2020, tập trung vào ba đột phá chiến lược: thể chế, nguồn nhân lực và hạ tầng.\n\nSự kiện 'Đại hội Đảng toàn quốc lần thứ XI' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đại hội Đảng toàn quốc lần thứ XI' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đại hội Đảng toàn quốc lần thứ XI",
       "Thời"
@@ -3220,7 +3220,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Quốc hội thông qua Luật Biển Việt Nam, hoàn thiện cơ sở pháp lý vững chắc bảo vệ và quản lý các vùng biển, đảo thuộc chủ quyền quốc gia.",
     "content": "Quốc hội thông qua Luật Biển Việt Nam, hoàn thiện cơ sở pháp lý vững chắc bảo vệ và quản lý các vùng biển, đảo thuộc chủ quyền quốc gia.\n\nSự kiện 'Luật Biển Việt Nam được thông qua' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Luật Biển Việt Nam được thông qua' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Luật Biển Việt Nam được thông qua",
       "Thời"
@@ -3241,7 +3241,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam cùng 10 quốc gia chính thức ký kết hiệp định thương mại tự do thế hệ mới, mở rộng không gian hợp tác kinh tế toàn cầu.",
     "content": "Việt Nam cùng 10 quốc gia chính thức ký kết hiệp định thương mại tự do thế hệ mới, mở rộng không gian hợp tác kinh tế toàn cầu.\n\nSự kiện 'Ký kết Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ký kết Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ký kết Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
       "CPTPP",
@@ -3263,7 +3263,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam trúng cử với số phiếu kỷ lục, hoàn thành xuất sắc nhiệm kỳ tại cơ quan quyền lực nhất LHQ, nâng cao uy tín ngoại giao.",
     "content": "Việt Nam trúng cử với số phiếu kỷ lục, hoàn thành xuất sắc nhiệm kỳ tại cơ quan quyền lực nhất LHQ, nâng cao uy tín ngoại giao.\n\nSự kiện 'Đảm nhận cương vị Ủy viên không thường trực Hội đồng Bảo an Liên Hợp Quốc lần 2' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Đảm nhận cương vị Ủy viên không thường trực Hội đồng Bảo an Liên Hợp Quốc lần 2' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Đảm nhận cương vị Ủy viên không thường trực Hội đồng Bảo an Liên Hợp Quốc lần 2",
       "Thời"
@@ -3284,7 +3284,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Hiệp định thương mại tự do thế hệ mới giữa Việt Nam và Liên minh châu Âu chính thức có hiệu lực, thúc đẩy xuất khẩu mạnh mẽ.",
     "content": "Hiệp định thương mại tự do thế hệ mới giữa Việt Nam và Liên minh châu Âu chính thức có hiệu lực, thúc đẩy xuất khẩu mạnh mẽ.\n\nSự kiện 'Ký kết Hiệp định Thương mại tự do Việt Nam - EU (EVFTA)' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ký kết Hiệp định Thương mại tự do Việt Nam - EU (EVFTA)' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ký kết Hiệp định Thương mại tự do Việt Nam",
       "EVFTA",
@@ -3306,7 +3306,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam kiểm soát đại dịch bằng các biện pháp y tế và xã hội, hạn chế thiệt hại. Đây là một cuộc chiến chống lại virus SARS-CoV-2 rất cam go, nhưng đội ngũ bác sĩ, công an cùng toàn dân đã chung tay đẩy lùi được đại dịch.",
     "content": "Việt Nam kiểm soát đại dịch bằng các biện pháp y tế và xã hội, hạn chế thiệt hại. Đây là một cuộc chiến chống lại virus SARS-CoV-2 rất cam go, nhưng đội ngũ bác sĩ, công an cùng toàn dân đã chung tay đẩy lùi được đại dịch.\n\nSự kiện 'Ứng phó đại dịch COVID-19' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Ứng phó đại dịch COVID-19' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Ứng phó đại dịch COVID",
       "Thời"
@@ -3327,7 +3327,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam liên tiếp nâng cấp quan hệ ngoại giao lên tầm cao nhất - Đối tác Chiến lược Toàn diện với các quốc gia lớn, khẳng định vị thế trường quốc tế.",
     "content": "Việt Nam liên tiếp nâng cấp quan hệ ngoại giao lên tầm cao nhất - Đối tác Chiến lược Toàn diện với các quốc gia lớn, khẳng định vị thế trường quốc tế.\n\nSự kiện 'Nâng cấp quan hệ đối tác chiến lược toàn diện với nhiều cường quốc' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Nâng cấp quan hệ đối tác chiến lược toàn diện với nhiều cường quốc' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Nâng cấp quan hệ đối tác chiến lược toàn diện với nhiều cường quốc",
       "Thời"
@@ -3348,7 +3348,7 @@ export const SEED_HISTORY_DATA = [
     "summary": "Việt Nam tiếp tục hội nhập quốc tế sâu rộng, tập trung phát triển kinh tế số, xã hội số và nâng cao vị thế ngoại giao trên trường quốc tế.",
     "content": "Việt Nam tiếp tục hội nhập quốc tế sâu rộng, tập trung phát triển kinh tế số, xã hội số và nâng cao vị thế ngoại giao trên trường quốc tế.\n\nSự kiện 'Giai đoạn hội nhập và phát triển số' diễn ra trong bối cảnh lịch sử quan trọng của dân tộc ta vào thời kỳ Thời đại Cận - Hiện đại. Đây là một mốc son tiêu biểu ghi nhận nỗ lực kiên cường, trí tuệ và tinh thần quật khởi của các thế hệ tiền nhân Việt Nam.\n\nTrải qua thăng trầm của lịch sử, tư liệu về 'Giai đoạn hội nhập và phát triển số' tiếp tục là nguồn cảm hứng và bài học vô giá cho thế hệ hôm nay trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
     "historicalSignificance": "Góp phần định hình dòng chảy lịch sử Việt Nam, khẳng định chủ quyền, bản lĩnh kiên cường và vị thế của dân tộc trong thời kỳ Thời đại Cận - Hiện đại.",
-    "thumbnail": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80",
+    "thumbnail": "img/history-placeholder.svg",
     "tags": [
       "Giai đoạn hội nhập và phát triển số",
       "Thời"

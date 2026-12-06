@@ -48,6 +48,11 @@ export class IStorageService {
     throw new Error("Method not implemented.");
   }
 
+  async submitArticleChangeRequest(request) { throw new Error("Method not implemented."); }
+  async getUserArticleChangeRequests(userId) { throw new Error("Method not implemented."); }
+  async getAllArticleChangeRequests() { throw new Error("Method not implemented."); }
+  async reviewArticleChangeRequest(requestId, decision) { throw new Error("Method not implemented."); }
+
   // === 3. DỮ LIỆU NGƯỜI DÙNG (USER STORE: BOOKMARKS & SEARCH HISTORY) ===
   async getUserProfile(userId) {
     throw new Error("Method not implemented.");

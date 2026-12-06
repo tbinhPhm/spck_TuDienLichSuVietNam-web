@@ -4,6 +4,7 @@ import { initFooter } from "./components/footer.js";
 import { getDatabaseService } from "./services/db-adapter.js";
 import { renderHistoryCardHTML, attachBookmarkHandlers } from "./main.js";
 import { navigateTo } from "./components/page-transition.js";
+import { isAdminUser } from "./config/admin-config.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   initNavbar("profile");
@@ -19,6 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
       renderUserProfile(db, user);
       loadBookmarks(db, user.uid);
       loadSearchHistory(db, user.uid);
+      loadArticleRequests(db, user);
     }
   });
 
@@ -48,10 +50,25 @@ function showGuestScreen() {
   }
 }
 
+async function loadArticleRequests(db, user) {
+  const container = document.getElementById("article-requests-container");
+  if (!container) return;
+  if (user.isAnonymous) { container.innerHTML = '<div class="history-item">Đăng nhập bằng email để gửi và theo dõi yêu cầu bài viết.</div>'; return; }
+  try {
+    const requests = await db.getUserArticleChangeRequests(user.uid);
+    if (!requests.length) { container.innerHTML = '<div class="history-item">Bạn chưa gửi yêu cầu nào.</div>'; return; }
+    const actions = { create: "Thêm bài viết", update: "Sửa bài viết", delete: "Xóa bài viết" };
+    const statuses = { pending: "Đang chờ admin duyệt", approved: "Đã duyệt", rejected: "Chưa được duyệt" };
+    container.innerHTML = requests.map(request => `<div class="history-item"><span><strong>${actions[request.action] || "Yêu cầu bài viết"}</strong> · ${escapeHTML(request.proposedData?.title || request.entryId || "Bài viết")}<br><small>${statuses[request.status] || "Đang xử lý"}</small></span><time>${request.createdAt ? new Date(request.createdAt).toLocaleDateString("vi-VN") : ""}</time></div>`).join("");
+  } catch (error) { container.innerHTML = `<div class="history-item">Không tải được yêu cầu: ${escapeHTML(error.message)}</div>`; }
+}
+
 async function renderUserProfile(db, user) {
   const nameEl = document.getElementById("profile-name");
   const emailEl = document.getElementById("profile-email");
   const logoutBtn = document.getElementById("profile-logout-btn");
+  const adminBtn = document.getElementById("profile-admin-btn");
+  if (adminBtn && isAdminUser(user)) adminBtn.style.display = "inline-flex";
 
   const isAnon = Boolean(user.isAnonymous);
   const displayName = user.displayName || (isAnon ? "Độc giả Ẩn danh" : (user.email ? user.email.split("@")[0] : "Thành viên"));

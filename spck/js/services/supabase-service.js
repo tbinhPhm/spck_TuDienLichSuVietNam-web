@@ -65,6 +65,11 @@ export class SupabaseService extends IStorageService {
     return this.fallback.getFeaturedEntries();
   }
 
+  async submitArticleChangeRequest(request) { return this.fallback.submitArticleChangeRequest(request); }
+  async getUserArticleChangeRequests(userId) { return this.fallback.getUserArticleChangeRequests(userId); }
+  async getAllArticleChangeRequests() { return this.fallback.getAllArticleChangeRequests(); }
+  async reviewArticleChangeRequest(requestId, decision) { return this.fallback.reviewArticleChangeRequest(requestId, decision); }
+
   async getUserProfile(userId) {
     return this.fallback.getUserProfile(userId);
   }

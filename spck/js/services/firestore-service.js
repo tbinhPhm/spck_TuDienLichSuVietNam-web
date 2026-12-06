@@ -19,17 +19,20 @@ import {
   setDoc,
   addDoc,
   updateDoc,
+  deleteDoc,
   query,
   where,
   orderBy,
   limit as firestoreLimit,
   arrayUnion,
   arrayRemove,
-  serverTimestamp
+  serverTimestamp,
+  runTransaction
 } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 import { IStorageService } from "./storage-interface.js";
 import { firebaseConfig } from "../config/firebase-config.js";
+import { isAdminUser } from "../config/admin-config.js";
 
 export class FirestoreService extends IStorageService {
   constructor() {
@@ -244,6 +247,66 @@ export class FirestoreService extends IStorageService {
       return all.data;
     }
   }
+
+  async submitArticleChangeRequest(request) {
+    if (!request.userId || !request.userEmail || this.auth.currentUser?.uid !== request.userId || this.auth.currentUser?.isAnonymous) throw new Error("Vui lòng đăng nhập bằng tài khoản email để gửi bài viết.");
+    if (!["create", "update", "delete"].includes(request.action)) throw new Error("Thao tác không hợp lệ.");
+    if (request.action === "update") {
+      const entry = await this.getEntryById(request.entryId);
+      if (!entry) throw new Error("Không tìm thấy bài viết cần đề xuất chỉnh sửa.");
+    }
+    if (request.action === "delete" && !(await this.getEntryById(request.entryId))) throw new Error("Không tìm thấy bài viết cần đề xuất xóa.");
+    const docRef = await addDoc(collection(this.db, "article_change_requests"), {
+      ...request, status: "pending", createdAt: new Date().toISOString()
+    });
+    return { success: true, id: docRef.id };
+  }
+
+  async getUserArticleChangeRequests(userId) {
+    const requestsCol = collection(this.db, "article_change_requests");
+    const snapshot = await getDocs(query(requestsCol, where("userId", "==", userId)));
+    return snapshot.docs.map(docSnap => ({ id: docSnap.id, ...docSnap.data() }))
+      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+  }
+
+  async getAllArticleChangeRequests() {
+    if (!this.isAdminUser(this.auth.currentUser)) throw new Error("Bạn không có quyền truy cập Admin Panel.");
+    const snapshot = await getDocs(collection(this.db, "article_change_requests"));
+    return snapshot.docs.map(docSnap => ({ id: docSnap.id, ...docSnap.data() }))
+      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+  }
+
+  async reviewArticleChangeRequest(requestId, decision) {
+    if (!this.isAdminUser(this.auth.currentUser)) throw new Error("Bạn không có quyền xử lý yêu cầu.");
+    if (!["approved", "rejected"].includes(decision)) throw new Error("Trạng thái xử lý không hợp lệ.");
+    const requestRef = doc(this.db, "article_change_requests", requestId);
+    const newEntryRef = decision === "approved" ? doc(collection(this.db, "history_entries")) : null;
+    await runTransaction(this.db, async transaction => {
+      const requestSnap = await transaction.get(requestRef);
+      if (!requestSnap.exists()) throw new Error("Không tìm thấy yêu cầu.");
+      const request = requestSnap.data();
+      if (request.status !== "pending") throw new Error("Yêu cầu này đã được xử lý.");
+      if (decision === "approved" && request.action === "create") {
+        const newEntry = { ...request.proposedData };
+        delete newEntry.id;
+        transaction.set(newEntryRef, newEntry);
+        transaction.update(requestRef, { status: decision, appliedEntryId: newEntryRef.id, reviewedAt: new Date().toISOString(), reviewedBy: this.auth.currentUser.uid });
+        return;
+      }
+      if (decision === "approved") {
+        if (!["update", "delete"].includes(request.action)) throw new Error("Loại yêu cầu không hợp lệ.");
+        const entryRef = doc(this.db, "history_entries", request.entryId);
+        const entrySnap = await transaction.get(entryRef);
+        if (!entrySnap.exists()) throw new Error("Bài viết không còn tồn tại.");
+        if (request.action === "update") transaction.update(entryRef, { ...request.proposedData, id: request.entryId });
+        else transaction.delete(entryRef);
+      }
+      transaction.update(requestRef, { status: decision, reviewedAt: new Date().toISOString(), reviewedBy: this.auth.currentUser.uid });
+    });
+    return { success: true };
+  }
+
+  isAdminUser(user) { return isAdminUser(user); }
 
   // === 3. DỮ LIỆU NGƯỜI DÙNG (USER STORE) ===
 

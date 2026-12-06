@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cẩm Nang Cá Nhân & Hồ Sơ - Đại Việt Ký Sử</title>
   
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=chatbox2">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   
   <style>
@@ -145,6 +145,7 @@
         </div>
 
         <div>
+          <a id="profile-admin-btn" href="admin.html" class="btn btn-primary btn-sm" style="display:none;margin-right:8px"><i class="fa-solid fa-shield-halved"></i> Admin Panel</a>
           <button id="profile-logout-btn" class="btn btn-outline btn-sm">
             <i class="fa-solid fa-right-from-bracket"></i> Đăng xuất
           </button>
@@ -159,6 +160,7 @@
 
       <!-- Navigation Tabs -->
       <div class="profile-nav-tabs">
+        <a class="btn btn-primary btn-sm" href="contribute.html" style="align-self:center"><i class="fa-solid fa-plus"></i> Đóng góp bài viết</a>
         <button class="profile-tab-btn active" id="tab-bookmarks-btn">
           <i class="fa-solid fa-bookmark"></i> Bài Viết Đã Lưu (<span id="bookmarks-count">0</span>)
         </button>
@@ -166,6 +168,12 @@
           <i class="fa-solid fa-clock-rotate-left"></i> Lịch Sử Tra Cứu
         </button>
       </div>
+
+      <section style="margin:24px 0 32px">
+        <h3 style="margin-bottom:12px">Yêu cầu bài viết của tôi</h3>
+        <p style="color:var(--color-text-muted);margin-bottom:14px">Mỗi lần thêm, sửa hoặc xóa sẽ được gửi riêng đến admin. Bài viết chỉ đổi sau khi được duyệt.</p>
+        <div id="article-requests-container" class="history-list"><div style="padding:16px;color:var(--color-text-muted)">Đang tải yêu cầu...</div></div>
+      </section>
 
       <!-- Tab Content 1: Bookmarks -->
       <div id="bookmarks-tab-content">
@@ -197,5 +205,6 @@
 
   <!-- Scripts -->
   <script type="module" src="js/profile.js"></script>
+  <script type="module" src="js/components/history-chatbox.js?v=chatbox3"></script>
 </body>
 </html>
